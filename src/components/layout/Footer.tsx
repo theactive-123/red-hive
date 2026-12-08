@@ -43,6 +43,12 @@ export default function Footer() {
             {site.phones.map((p) => (
               <FooterContact key={p.href} label={p.label} value={p.display} href={p.href} />
             ))}
+            <div className="flex items-baseline gap-4">
+              <span className="w-20 shrink-0 text-sm text-white/50">Address</span>
+              <address className="text-lg not-italic text-white/85">
+                {site.address.street}, {site.address.city}, {site.address.region} {site.address.postalCode}
+              </address>
+            </div>
           </div>
           <ul className="mt-10 flex gap-2">
             {socials.filter((s) => site.social[s.key]).map((s) => (

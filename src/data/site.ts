@@ -28,7 +28,7 @@ export const site = {
   } as Record<"linkedin" | "clutch" | "crunchbase" | "github" | "facebook" | "instagram", string>,
   // Optional company facts for the Organization schema. Leave empty until confirmed.
   foundingDate: "", // e.g. "2016"
-  address: { street: "", city: "", region: "", postalCode: "", country: "US" },
+  address: { street: "10603 White Bridge Ln", city: "Sugar Land", region: "TX", postalCode: "77498", country: "US" },
   // PLACEHOLDER figures (not shown on the site yet): replace with your real numbers before launch.
   stats: [
     { value: 150, suffix: "+", label: "Products shipped" },

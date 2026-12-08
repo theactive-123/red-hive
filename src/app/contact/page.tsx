@@ -46,6 +46,14 @@ export default function ContactPage() {
                 </a>
               </div>
             ))}
+            <div data-reveal>
+              <p className="tag mb-3">Address</p>
+              <address className="text-xl not-italic">
+                {site.address.street}
+                <br />
+                {site.address.city}, {site.address.region} {site.address.postalCode}
+              </address>
+            </div>
           </aside>
           <div data-reveal className="md:col-span-8">
             <ContactForm email={site.email} />

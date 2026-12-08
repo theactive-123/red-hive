@@ -14,7 +14,7 @@ export function GET() {
     "",
     `> ${site.description}`,
     "",
-    `Contact: ${site.email} · ${site.phones[0].display}`,
+    `Contact: ${site.email} · ${site.phones[0].display} · ${site.address.street}, ${site.address.city}, ${site.address.region} ${site.address.postalCode}`,
     "",
     "## Services",
     ...services.map((s) => `- [${s.name}](${u(`/services/${s.slug}`)}): ${s.tagline}`),
