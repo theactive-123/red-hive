@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useState } from "react";
 import { testimonials } from "@/data/testimonials";
 
@@ -45,7 +46,22 @@ export default function Testimonials() {
                 <span className="block font-medium">{t.name}</span>
                 <span className="block text-sm text-muted">
                   {t.role}
-                  {t.company ? <>, {t.url ? <a href={t.url} target="_blank" rel="noopener noreferrer" className="underline underline-offset-4">{t.company}</a> : t.company}</> : null}
+                  {t.company ? (
+                    <>
+                      ,{" "}
+                      {t.url?.startsWith("/") ? (
+                        <Link href={t.url} className="underline decoration-red underline-offset-4">
+                          {t.company}
+                        </Link>
+                      ) : t.url ? (
+                        <a href={t.url} target="_blank" rel="noopener noreferrer" className="underline underline-offset-4">
+                          {t.company}
+                        </a>
+                      ) : (
+                        t.company
+                      )}
+                    </>
+                  ) : null}
                 </span>
               </span>
             </figcaption>

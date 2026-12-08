@@ -37,7 +37,7 @@ export const industries: Industry[] = [
     faqs: [
       { q: "Do you build HIPAA-compliant software?", a: "We build software that supports HIPAA requirements: encryption in transit and at rest, access controls, audit logging and hosting with a signed BAA. Compliance also depends on your organisation's policies, so we work with your compliance team on those." },
       { q: "Can you integrate with our EHR?", a: "Yes. We use FHIR APIs, HL7 messaging or vendor-specific APIs, depending on what your EHR supports and the access your organisation has." },
-      { q: "How much does healthcare software cost?", a: "A telehealth or patient portal MVP usually costs $50k-$120k. Integrations with EHRs and extra compliance work are the main reasons for higher budgets." },
+      { q: "How much does healthcare software cost?", a: "A telehealth or patient portal MVP usually costs $20k-$60k depending on integrations. Integrations with EHRs and extra compliance work are the main reasons for higher budgets, and complex versions run $60k-$150k or more." },
       { q: "Can patients use it on their phones?", a: "Yes. We design for mobile first, because that's how most patients will use it. Native or cross-platform apps are an option when you need device features like Bluetooth for monitoring equipment." },
     ],
   },
@@ -76,7 +76,7 @@ export const industries: Industry[] = [
     tech: ["react", "nextjs", "react-native", "kotlin", "swift", "nodejs", "postgresql", "aws"],
     faqs: [
       { q: "Can you integrate with banking and payment APIs?", a: "Yes. We've worked with Stripe, Plaid, Adyen, open-banking APIs and various KYC services. We choose partners that fit your markets and licensing." },
-      { q: "How much does a fintech app cost?", a: "A fintech MVP usually ranges from $60k to $150k depending on integrations, compliance needs and platforms. Regulated features and security reviews add scope compared with a typical consumer app." },
+      { q: "How much does a fintech app cost?", a: "A fintech MVP usually ranges from $20k to $60k depending on integrations, compliance needs and platforms, and complex versions run $60k to $150k or more. Regulated features and security reviews add scope compared with a typical consumer app." },
       { q: "Do you handle compliance certification?", a: "We build software that supports your compliance obligations and produce documentation for audits. Your organisation obtains formal certification, and we work with your compliance advisors along the way." },
       { q: "How do you keep financial data secure?", a: "Encryption, least-privilege access, secrets management, regular dependency scanning and penetration testing before launch. Sensitive card data stays with certified processors and never touches your servers." },
     ],
@@ -148,7 +148,7 @@ export const industries: Industry[] = [
       { q: "Should we build a custom LMS or use an existing one?", a: "If your needs match Moodle or a SaaS LMS, start there. Custom platforms make sense when the learning experience is your product, or when you need workflows and integrations existing tools can't handle." },
       { q: "Do you make platforms accessible?", a: "Yes. We design and test against WCAG 2.2 AA, including keyboard navigation, captions, contrast and screen-reader support." },
       { q: "Can you integrate with tools schools already use?", a: "Yes. We integrate with Google Classroom, Microsoft Teams, Zoom, student information systems and LTI-compatible tools." },
-      { q: "How much does an eLearning platform cost?", a: "A focused course platform MVP usually costs $40k-$100k. Larger LMS builds with live classes and complex reporting cost more." },
+      { q: "How much does an eLearning platform cost?", a: "A focused course platform MVP usually costs $20k-$60k depending on integrations. Larger LMS builds with live classes and complex reporting run $60k-$150k or more." },
     ],
   },
   {
@@ -183,7 +183,7 @@ export const industries: Industry[] = [
       { q: "Can you integrate with our telematics devices?", a: "Yes. We work with common telematics providers through their APIs and can ingest raw GPS data directly when needed." },
       { q: "Do driver apps work without signal?", a: "Yes. Our driver apps store jobs and updates locally and sync when the connection comes back." },
       { q: "Can you optimize our delivery routes?", a: "Yes. We use routing engines and optimization libraries that consider delivery windows, vehicle capacity and traffic." },
-      { q: "How much does logistics software cost?", a: "A tracking platform with a driver app usually costs $60k-$150k depending on integrations and how much optimization logic is involved." },
+      { q: "How much does logistics software cost?", a: "A tracking platform with a driver app usually costs $20k-$60k depending on integrations and how much optimization logic is involved." },
     ],
   },
   {
@@ -218,7 +218,7 @@ export const industries: Industry[] = [
       { q: "Can you integrate MLS or listing feeds?", a: "Yes. We integrate with MLS/IDX feeds and listing APIs, and build import tools for agencies that manage their own data." },
       { q: "Can tenants pay rent through the app?", a: "Yes. We integrate payment providers for card and bank payments, with automatic reminders and receipts." },
       { q: "Do you build map-based property search?", a: "Yes. We build map search with clustering, drawn search areas and filters using Mapbox or Google Maps." },
-      { q: "How much does property management software cost?", a: "A focused property management or tenant app MVP usually costs $40k-$100k depending on features and integrations." },
+      { q: "How much does property management software cost?", a: "A focused property management or tenant app MVP usually costs $20k-$60k depending on features and integrations." },
     ],
   },
   {
@@ -250,7 +250,7 @@ export const industries: Industry[] = [
     compliance: ["Built to support PCI DSS requirements", "GDPR-aware location data handling"],
     tech: ["flutter", "react-native", "nodejs", "nestjs", "postgresql", "redis", "firebase", "aws"],
     faqs: [
-      { q: "How much does an on-demand app cost?", a: "Because you need customer, provider and admin apps, an on-demand MVP usually costs $60k-$150k. Starting with a narrower feature set in one city keeps it on the lower end." },
+      { q: "How much does an on-demand app cost?", a: "Because you need customer, provider and admin apps, an on-demand MVP usually costs $20k-$60k. Starting with a narrower feature set in one city keeps it on the lower end." },
       { q: "Can one codebase serve iOS and Android?", a: "Yes. We usually build both the customer and provider apps in Flutter or React Native to keep costs down." },
       { q: "How do you handle marketplace payments?", a: "We use providers like Stripe Connect to charge customers, hold funds, take your commission and pay providers on a schedule." },
       { q: "Can the platform handle peak demand?", a: "We load test before launch and design the backend with queues, caching and autoscaling so it holds up during busy periods." },
@@ -288,7 +288,7 @@ export const industries: Industry[] = [
       { q: "Can you integrate with our PMS or channel manager?", a: "Yes. We integrate with common property management systems and channel managers to keep availability and rates in sync." },
       { q: "Can you connect to GDS or supplier APIs?", a: "Yes. We've built integrations with travel supplier APIs for flights, hotels, tours and activities." },
       { q: "How can a direct booking engine help?", a: "A fast booking engine on your own site lets you keep the commission you'd pay an OTA, and gives you the guest relationship and data." },
-      { q: "How much does travel software cost?", a: "A booking engine or guest app MVP usually costs $40k-$120k depending on integrations and the number of suppliers involved." },
+      { q: "How much does travel software cost?", a: "A booking engine or guest app MVP usually costs $20k-$60k depending on integrations and the number of suppliers involved." },
     ],
   },
 ];

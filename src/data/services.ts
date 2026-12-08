@@ -31,7 +31,7 @@ export const services: Service[] = [
     ],
     tech: ["react", "nextjs", "typescript", "nodejs", "nestjs", "postgresql", "redis", "aws", "docker"],
     faqs: [
-      { q: "How much does custom web application development cost?", a: "It mostly comes down to scope, integrations and how many user roles you need. A focused internal tool or portal usually starts around $15k-$40k. A multi-role platform with several integrations tends to land between $50k and $150k or more. We give you a fixed estimate after a short discovery phase." },
+      { q: "How much does custom web application development cost?", a: "It mostly comes down to scope, integrations and how many user roles you need. A focused internal tool or portal usually starts around $10k-$25k. A multi-role platform with several integrations tends to land between $25k and $60k, and complex platforms run $60k-$150k or more. We give you a fixed estimate after a short discovery phase." },
       { q: "How long does it take to build a web app?", a: "A well-scoped first release usually takes 8-16 weeks, including discovery, design, development and QA. Bigger platforms ship in phases. You can launch the core features early and add to them every two-week sprint." },
       { q: "Which technology stack do you recommend?", a: "For most projects we use React or Next.js with TypeScript on the front end and Node.js with PostgreSQL behind it. It's fast and there are plenty of developers who know it. If you already run on .NET, Laravel or Python, we'll build on that instead of starting over." },
       { q: "Will I own the source code?", a: "Yes. The code, designs and documentation are yours from the first commit. We work in your repositories, or transfer ours to you at the end. We don't use proprietary frameworks that tie you to us." },
@@ -68,7 +68,7 @@ export const services: Service[] = [
     ],
     tech: ["flutter", "react-native", "swift", "kotlin", "firebase", "nodejs", "supabase", "graphql", "aws"],
     faqs: [
-      { q: "How much does it cost to build a mobile app?", a: "A focused cross-platform MVP often starts around $25k-$60k. Apps with custom backends, payments and real-time features usually run from $60k to $200k or more. The biggest cost drivers are the number of screens, the backend and third-party integrations. We send a detailed estimate after discovery." },
+      { q: "How much does it cost to build a mobile app?", a: "A focused cross-platform MVP often starts around $10k-$25k. Apps with custom backends, payments and real-time features usually run from $25k to $60k, and complex platforms $60k to $150k or more. The biggest cost drivers are the number of screens, the backend and third-party integrations. We send a detailed estimate after discovery." },
       { q: "Should I choose Flutter, React Native or native?", a: "Flutter and React Native give you iOS and Android from one codebase, which typically saves 30-40% of the effort. Native Swift or Kotlin makes sense for heavy graphics, deep hardware access or when you only need one platform. We'll recommend one based on your roadmap and explain why." },
       { q: "How long does mobile app development take?", a: "A first version usually takes 10-20 weeks from discovery to store launch. Simpler MVPs can ship sooner. We release in phases so real users can try it early." },
       { q: "Do you handle App Store and Google Play submission?", a: "Yes. We prepare the store assets, privacy disclosures and review notes, run TestFlight and internal testing, and deal with reviewer feedback until the app is live." },
@@ -105,7 +105,7 @@ export const services: Service[] = [
     ],
     tech: ["nextjs", "react", "typescript", "nodejs", "nestjs", "postgresql", "redis", "aws", "docker", "kubernetes"],
     faqs: [
-      { q: "How much does it cost to build a SaaS product?", a: "A SaaS MVP with sign-up, billing and one core workflow usually costs $30k-$80k. A more complete product with integrations, reporting and an admin console is often $80k-$250k. We help you decide what has to be in version one and what can wait." },
+      { q: "How much does it cost to build a SaaS product?", a: "A SaaS MVP with sign-up, billing and one core workflow usually costs $10k-$25k. A more complete product with integrations, reporting and an admin console is often $25k-$60k. We help you decide what has to be in version one and what can wait." },
       { q: "How long until we can launch?", a: "Most SaaS MVPs launch in 10-16 weeks. We aim to get you a paid pilot as early as possible and build the rest in two-week sprints based on what those first customers tell you." },
       { q: "How do you handle multi-tenancy?", a: "Usually with a shared database and tenant IDs enforced by PostgreSQL row-level security. For customers with strict requirements we can isolate them in separate schemas or databases. We pick the model based on your customers and compliance needs." },
       { q: "Can you add billing to our existing product?", a: "Yes. We regularly add Stripe subscriptions, usage metering, trials and customer portals to products that started out free or were invoiced by hand." },
@@ -142,7 +142,7 @@ export const services: Service[] = [
     ],
     tech: ["react", "nextjs", "flutter", "react-native", "typescript", "vuejs"],
     faqs: [
-      { q: "How much does UI/UX design cost?", a: "Design for an MVP typically costs $8k-$25k depending on the number of screens and how much research is involved. A full design system for a larger product can be more. We price design separately or as part of a build." },
+      { q: "How much does UI/UX design cost?", a: "Design for an MVP typically costs $3k-$8k depending on the number of screens and how much research is involved. A full design system for a larger product typically costs $8k-$20k. We price design separately or as part of a build." },
       { q: "How long does the design phase take?", a: "For most products, 3-6 weeks covers research, wireframes, visual design and a tested prototype. We can start development on the finished flows while the rest is still being designed." },
       { q: "Can you redesign our existing product?", a: "Yes. We begin with a UX audit and a look at your analytics, then fix the most painful flows first. A redesign doesn't have to be one big release." },
       { q: "Do you work in Figma?", a: "Yes. Everything is in Figma, and the file is yours. We set it up so your own designers can keep working in it after we're done." },
@@ -179,7 +179,7 @@ export const services: Service[] = [
     ],
     tech: ["nextjs", "react", "react-native", "flutter", "supabase", "firebase", "nodejs", "typescript"],
     faqs: [
-      { q: "How much does an MVP cost?", a: "Most of the MVPs we build cost between $20k and $60k. A web-only product with a simple backend sits at the lower end. Mobile apps with payments, maps or real-time features push it higher. We'll suggest ways to cut the scope if the budget is tight." },
+      { q: "How much does an MVP cost?", a: "Most of the MVPs we build cost between $10k and $25k. A web-only product with a simple backend sits at the lower end. Mobile apps with payments, maps or real-time features push it higher. We'll suggest ways to cut the scope if the budget is tight." },
       { q: "How fast can you launch an MVP?", a: "Typically 8-14 weeks. Week one is scoping, weeks two and three are design and prototype, and the rest is development in two-week sprints with a demo at the end of each." },
       { q: "What if my idea changes during the build?", a: "It usually does, and that's fine. We plan in two-week sprints, so changing priorities costs very little as long as we know early." },
       { q: "Will the MVP code be thrown away later?", a: "No. We build MVPs with the same standards as larger products: tests, code reviews and a sensible architecture. When you raise money, your new team can keep building on it." },
@@ -216,7 +216,7 @@ export const services: Service[] = [
     ],
     tech: ["dotnet", "nodejs", "nestjs", "angular", "react", "postgresql", "azure", "aws", "kubernetes", "docker"],
     faqs: [
-      { q: "How much does enterprise software development cost?", a: "Enterprise projects vary widely. A single workflow tool or integration might be $40k-$100k. A larger platform that replaces several systems can run well beyond $250k. We usually begin with a paid discovery phase that ends in a fixed-price proposal." },
+      { q: "How much does enterprise software development cost?", a: "Enterprise projects vary widely. A single workflow tool or integration might be $10k-$60k. A larger platform that replaces several systems usually runs $60k-$150k or more. We usually begin with a paid discovery phase that ends in a fixed-price proposal." },
       { q: "Can you work with our internal IT team?", a: "Yes, and we prefer to. We follow your security policies, coding standards and change process, and we hand over documentation so your team can run the system afterwards." },
       { q: "Do you support single sign-on?", a: "Yes. We integrate with Azure AD (Entra ID), Okta, Google Workspace and other SAML or OpenID Connect providers." },
       { q: "How do you avoid disrupting daily operations?", a: "We roll out in phases, run old and new systems side by side where it makes sense, and migrate data with checks at every step. Go-lives are planned with your operations team." },
@@ -254,7 +254,7 @@ export const services: Service[] = [
     tech: ["shopify", "nextjs", "react", "nodejs", "strapi", "postgresql", "wordpress", "aws"],
     faqs: [
       { q: "Shopify or a custom e-commerce build?", a: "For most brands, Shopify is the right start. It's reliable and your team can run it without developers. We go headless or fully custom when you need unusual product logic, a marketplace or more design freedom than themes allow." },
-      { q: "How much does an e-commerce website cost?", a: "A custom Shopify theme usually costs $10k-$35k. Headless storefronts and marketplaces typically range from $40k to $150k or more, depending on integrations and catalogue complexity." },
+      { q: "How much does an e-commerce website cost?", a: "A custom Shopify theme usually costs $3k-$12k. Headless storefronts and marketplaces typically range from $15k to $60k, depending on integrations and catalogue complexity." },
       { q: "Can you migrate our store to a new platform?", a: "Yes. We move products, customers, orders and URLs with redirects in place, so you keep your SEO and order history." },
       { q: "How do you make stores load faster?", a: "We optimize images, cut down third-party scripts, cache aggressively and, where it pays off, use a headless Next.js frontend. We measure Core Web Vitals before and after every change." },
       { q: "Can you integrate with our ERP or warehouse?", a: "Yes. We've connected stores to NetSuite, Odoo, SAP Business One, Cin7 and custom warehouse systems for inventory, orders and fulfilment." },
@@ -327,7 +327,7 @@ export const services: Service[] = [
     ],
     tech: ["openai", "langchain", "python", "fastapi", "nodejs", "postgresql", "aws", "nextjs"],
     faqs: [
-      { q: "How much does it cost to add AI to our product?", a: "A focused AI feature, such as a support assistant over your docs, usually costs $15k-$50k to build. Larger agent-based workflows or custom models cost more. Running costs depend on usage, and we estimate them up front." },
+      { q: "How much does it cost to add AI to our product?", a: "A focused AI feature, such as a support assistant over your docs, usually costs $5k-$20k to build. Larger agent-based workflows usually cost $20k-$60k, and custom models cost more. Running costs depend on usage, and we estimate them up front." },
       { q: "Is our data safe with AI models?", a: "We use providers and settings that don't train on your data, keep sensitive information out of prompts where possible, and can run open-source models in your own cloud when required." },
       { q: "How do you stop the AI from making things up?", a: "We ground answers in your own content with retrieval, show sources, test against an evaluation set, and set the assistant to say it doesn't know rather than guess." },
       { q: "Which models do you use?", a: "We pick per task. GPT and Claude models for reasoning and writing, smaller or open-source models for high-volume or private workloads. We often route between several to balance quality and cost." },
@@ -402,7 +402,7 @@ export const services: Service[] = [
     tech: ["react", "nextjs", "nodejs", "laravel", "wordpress", "flutter", "react-native", "aws", "docker"],
     faqs: [
       { q: "Can you maintain software another team built?", a: "Yes. We start with a short audit to understand the code, set up monitoring, and fix the highest risks first. After that it's regular maintenance." },
-      { q: "How much does a maintenance plan cost?", a: "Plans usually start from about $1,000 a month for smaller apps and scale with the hours and response times you need. We'll recommend a plan after the audit." },
+      { q: "How much does a maintenance plan cost?", a: "Plans usually start from about $500 a month for smaller apps and scale with the hours and response times you need. We'll recommend a plan after the audit." },
       { q: "What response times do you offer?", a: "Depending on the plan, critical issues get a response within 1-4 hours, around the clock on higher tiers. Non-urgent issues are handled during business hours." },
       { q: "Do unused hours roll over?", a: "On most plans, unused hours roll over for one month, so a quiet month isn't wasted." },
       { q: "Is there a long-term contract?", a: "No. Plans run month to month after an initial three-month period, which is the time it takes to get properly familiar with a codebase." },

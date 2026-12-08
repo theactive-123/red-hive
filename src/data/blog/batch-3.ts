@@ -20,11 +20,11 @@ export const blogBatch3: Post[] = [
     body: [
       {
         type: "p",
-        text: "Plan to spend roughly 15-20% of your initial build cost every year to keep an app healthy after launch. For an app that cost $80,000 to build, that means somewhere around $12,000 to $16,000 a year before you add a single new feature. Third-party services such as hosting, email, SMS and app store accounts come on top, and they grow with your user count.",
+        text: "Plan to spend roughly 15-20% of your initial build cost every year to keep an app healthy after launch. For an app that cost $40,000 to build, that means somewhere around $6,000 to $8,000 a year before you add a single new feature. Third-party services such as hosting, email, SMS and app store accounts come on top, and they grow with your user count.",
       },
       {
         type: "p",
-        text: "That range is a typical US market figure, not a quote. The real number depends on how many platforms you ship, how many outside services you connect to, and how quickly your users expect fixes. Below is what the money pays for and how to keep it under control.",
+        text: "That range is a planning figure, not a quote. The real number depends on how many platforms you ship, how many outside services you connect to, and how quickly your users expect fixes. Below is what the money pays for and how to keep it under control.",
       },
       { type: "h2", text: "What app maintenance actually covers" },
       {
@@ -56,9 +56,9 @@ export const blogBatch3: Post[] = [
         type: "table",
         head: ["Type of app", "Typical build cost", "Yearly maintenance (15-20%)"],
         rows: [
-          ["Focused MVP: one platform, core flows, simple admin", "$25k-$60k", "$3,750-$12,000"],
-          ["Mid-size product: web and mobile or iOS and Android, integrations, admin panel", "$60k-$150k", "$9,000-$30,000"],
-          ["Complex platform: multi-tenant, compliance, real-time, many integrations", "$150k-$400k+", "$22,500-$80,000+"],
+          ["Focused MVP: one platform, core flows, simple admin", "$10k-$25k", "$1,500-$5,000"],
+          ["Mid-size product: web and mobile or iOS and Android, integrations, admin panel", "$25k-$60k", "$3,750-$12,000"],
+          ["Complex platform: multi-tenant, compliance, real-time, many integrations", "$60k-$150k+", "$9,000-$30,000+"],
         ],
       },
       {
@@ -193,7 +193,7 @@ export const blogBatch3: Post[] = [
     body: [
       {
         type: "p",
-        text: "On a typical startup budget, you can add AI to your app in a useful way, but usually only one AI feature in the first release, and usually a simple one. A focused MVP in the US market runs $25k-$60k over 8-12 weeks. A single AI feature built on a hosted model, such as summarizing, drafting or extracting data, fits inside that if you cut something else. A multi-step AI agent that runs your customers' workflows does not.",
+        text: "On a typical startup budget, you can add AI to your app in a useful way, but usually only one AI feature in the first release, and usually a simple one. A focused MVP with our team runs $10k-$25k over 6-10 weeks. A single AI feature built on a hosted model, such as summarizing, drafting or extracting data, fits inside that if you cut something else. A multi-step AI agent that runs your customers' workflows does not.",
       },
       {
         type: "p",
@@ -211,16 +211,16 @@ export const blogBatch3: Post[] = [
       { type: "h2", text: "Four tiers of AI features and what they cost" },
       {
         type: "p",
-        text: "We group AI features into rough tiers by build effort. The dollar figures below are derived from typical US onshore rates of $120-$200 an hour for one developer, so treat them as planning ranges. Nearshore and offshore teams cost less per hour, and a real estimate depends on your data, your users and how polished the feature needs to be.",
+        text: "We group AI features into rough tiers by build effort. The dollar figures below are our typical ranges: a focused AI feature usually costs $5k-$20k, and larger agent workflows $20k-$60k. Treat them as planning ranges; a real estimate depends on your data, your users and how polished the feature needs to be.",
       },
       {
         type: "table",
-        head: ["Tier", "Examples", "Typical build effort", "Rough added cost (US onshore)"],
+        head: ["Tier", "Examples", "Typical build effort", "Rough added cost"],
         rows: [
-          ["1. Single prompt", "Summarize a thread, draft a reply, rewrite text, classify a ticket", "1-2 weeks", "$5k-$16k"],
-          ["2. Structured extraction", "Pull fields from invoices, resumes or forms into your database, with a review screen", "2-4 weeks", "$10k-$32k"],
-          ["3. Answers from your data (RAG)", "Ask questions over help docs, contracts or a customer's own records, with citations", "4-8 weeks", "$20k-$64k"],
-          ["4. Agents and automation", "Multi-step tasks that call tools, update records or act on the user's behalf", "8+ weeks", "Usually beyond an MVP budget"],
+          ["1. Single prompt", "Summarize a thread, draft a reply, rewrite text, classify a ticket", "1-2 weeks", "$5k-$8k"],
+          ["2. Structured extraction", "Pull fields from invoices, resumes or forms into your database, with a review screen", "2-4 weeks", "$8k-$14k"],
+          ["3. Answers from your data (RAG)", "Ask questions over help docs, contracts or a customer's own records, with citations", "4-8 weeks", "$12k-$20k"],
+          ["4. Agents and automation", "Multi-step tasks that call tools, update records or act on the user's behalf", "8+ weeks", "$20k-$60k, usually beyond an MVP budget"],
         ],
       },
       {
@@ -558,9 +558,9 @@ export const blogBatch3: Post[] = [
         type: "table",
         head: ["Factor", "Buy (off-the-shelf)", "Build (custom)"],
         rows: [
-          ["Upfront cost", "Low: setup and data import", "Typically $60k-$150k for a mid-size system, more for a multi-tenant platform"],
+          ["Upfront cost", "Low: setup and data import", "Typically $25k-$60k for a mid-size system, more for a multi-tenant platform"],
           ["Ongoing cost", "Subscription per user, location or order volume", "Roughly 15-20% of the build cost per year, plus hosting"],
-          ["Time to start", "Days to weeks", "3-6 months for a mid-size system"],
+          ["Time to start", "Days to weeks", "3-5 months for a mid-size system"],
           ["Fit to workflow", "You adapt to the product", "The product follows your workflow"],
           ["Roles and permissions", "Whatever the vendor offers", "As granular as you need"],
           ["Integrations", "Those the vendor supports", "Any system with an API"],
@@ -569,7 +569,7 @@ export const blogBatch3: Post[] = [
       },
       {
         type: "p",
-        text: "These are typical US market ranges, and a real estimate depends on scope. A simple internal stock tracker with one warehouse could sit in the $25k-$60k MVP range. A multi-company platform with point of sale, purchasing and analytics is a mid-size to complex build.",
+        text: "These are our typical ranges, and a real estimate depends on scope. A simple internal stock tracker with one warehouse could sit in the $10k-$25k MVP range. A multi-company platform with point of sale, purchasing and analytics is a mid-size to complex build.",
       },
       { type: "h2", text: "What a custom system looks like in practice" },
       {
@@ -769,16 +769,16 @@ export const blogBatch3: Post[] = [
       { type: "h2", text: "What a PWA costs compared with native apps" },
       {
         type: "p",
-        text: "The figures below are typical US market ranges, and a real estimate depends on scope. The main saving with a PWA comes from building one client instead of two or three.",
+        text: "The figures below are our typical ranges, and a real estimate depends on scope. The main saving with a PWA comes from building one client instead of two or three.",
       },
       {
         type: "table",
         head: ["Approach", "What you get", "Typical build range"],
         rows: [
-          ["PWA, focused MVP", "One web app that installs on phones and desktops, core flows, simple admin", "$25k-$60k, 8-12 weeks"],
-          ["PWA with offline sync and push", "Offline data entry, background sync, notifications, admin panel, integrations", "$60k-$150k, 3-6 months"],
-          ["Web app plus cross-platform mobile app", "A web app and one Flutter or React Native app for both stores", "$60k-$150k, 3-6 months"],
-          ["Web app plus two native apps", "Separate Swift and Kotlin apps alongside the web app", "Upper end of mid-size, or $150k+ with complex features"],
+          ["PWA, focused MVP", "One web app that installs on phones and desktops, core flows, simple admin", "$10k-$25k, 6-10 weeks"],
+          ["PWA with offline sync and push", "Offline data entry, background sync, notifications, admin panel, integrations", "$25k-$60k, 3-5 months"],
+          ["Web app plus cross-platform mobile app", "A web app and one Flutter or React Native app for both stores", "$25k-$60k, 3-5 months"],
+          ["Web app plus two native apps", "Separate Swift and Kotlin apps alongside the web app", "Upper end of mid-size, or $60k-$150k+ with complex features"],
         ],
       },
       {
@@ -993,7 +993,7 @@ export const blogBatch3: Post[] = [
     title: "Software Project Estimates: Why Quotes Differ So Much",
     seoTitle: "Software Development Estimates: Why Quotes Differ",
     seoDescription:
-      "Why a software development estimate can range from $30k to $300k for the same idea: scope assumptions, rates, risk, pricing models and how to compare quotes.",
+      "Why a software development estimate can range from $10k to $100k for the same idea: scope assumptions, rates, risk, pricing models and how to compare quotes.",
     excerpt:
       "Three agencies, one brief, three very different numbers. Here is why software quotes vary so widely, what each number usually assumes, and how to compare them fairly before you sign.",
     date: "2027-02-25",
@@ -1070,15 +1070,15 @@ export const blogBatch3: Post[] = [
       { type: "h2", text: "What a realistic range looks like" },
       {
         type: "p",
-        text: "For context, these are the typical US market ranges we use across our cost guides. A real estimate depends on scope, and our [SaaS MVP cost guide](/insights/saas-mvp-cost) breaks one category down in more detail.",
+        text: "For context, these are the typical ranges we use across our cost guides. A real estimate depends on scope, and our [SaaS MVP cost guide](/insights/saas-mvp-cost) breaks one category down in more detail.",
       },
       {
         type: "table",
         head: ["Project type", "Typical range", "Typical timeline"],
         rows: [
-          ["Focused MVP: one platform, core flows, simple admin", "$25k-$60k", "8-12 weeks"],
-          ["Mid-size product: web and mobile, integrations, admin panel", "$60k-$150k", "3-6 months"],
-          ["Complex platform: multi-tenant SaaS, compliance, real-time, many integrations", "$150k-$400k+", "6-12 months"],
+          ["Focused MVP: one platform, core flows, simple admin", "$10k-$25k", "6-10 weeks"],
+          ["Mid-size product: web and mobile, integrations, admin panel", "$25k-$60k", "3-5 months"],
+          ["Complex platform: multi-tenant SaaS, compliance, real-time, many integrations", "$60k-$150k+", "5-9 months"],
           ["Ongoing maintenance", "Roughly 15-20% of build cost per year", "Ongoing"],
         ],
       },

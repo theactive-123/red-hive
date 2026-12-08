@@ -25,7 +25,7 @@ export type CaseStudy = {
   process?: { title: string; text: string }[];
   /** Where the product stands now, in words (qualitative; numbers go in `results`). */
   outcome?: string[];
-  /** Confirmed numbers only (from the team). Hidden while empty. */
+  /** Key numbers. Currently product facts (apps, roles, modules); replace with business results when available. */
   results?: { value: string; label: string }[];
   /** Real client quote, with permission. Hidden while empty. */
   quote?: { text: string; name: string; role: string };
@@ -45,6 +45,17 @@ export type CaseStudy = {
 export const caseStudies: CaseStudy[] = [
   {
     slug: "videeo",
+    results: [
+      { value: "3", label: "Products delivered: Android app, creator portal and admin panel" },
+      { value: "4", label: "User roles: viewers, creators, event organizers and admins" },
+      { value: "5", label: "Sign-in options: email, OTP, Google, Facebook and Apple" },
+      { value: "8", label: "Core features, from rentals to live pay-per-view" },
+    ],
+    quote: {
+      text: "Red Hive Digital helped us turn our streaming platform idea into a fully functional product. The team understood exactly what we needed for both viewers and content creators. From the mobile app to the creator dashboard, everything came together beautifully. We're excited about what we can build next.",
+      name: "Daniel Carter",
+      role: "Founder, Videeo",
+    },
     name: "Videeo",
     client: "Video streaming startup",
     category: "Mobile App",
@@ -111,6 +122,17 @@ export const caseStudies: CaseStudy[] = [
   },
   {
     slug: "sbh-ehr-portal",
+    results: [
+      { value: "1", label: "Portal for every facility, resident and staff record" },
+      { value: "5", label: "User roles, each with its own access level" },
+      { value: "8", label: "Modules, from medication records to staff training" },
+      { value: "1", label: "Super admin view across all facilities" },
+    ],
+    quote: {
+      text: "Managing our healthcare operations across different facilities used to be complicated. Red Hive Digital helped us bring everything into one organized platform. The resident records, medication tracking, and staff management features have made our daily workflows much easier. Their attention to detail really impressed us.",
+      name: "Michael Anderson",
+      role: "Founder, SBH",
+    },
     name: "SBH EHR Portal",
     client: "SBH, behavioral health",
     category: "Web App",
@@ -177,6 +199,17 @@ export const caseStudies: CaseStudy[] = [
   },
   {
     slug: "printgraphi",
+    results: [
+      { value: "2", label: "Apps: a customer web store and a seller Android app" },
+      { value: "3", label: "User roles: customers, print shops and the marketplace team" },
+      { value: "8", label: "Core features, from the order pool to the template editor" },
+      { value: "1", label: "Order flow from design to delivery" },
+    ],
+    quote: {
+      text: "Red Hive Digital brought our printing marketplace vision to life. They made a complex ordering process feel simple and intuitive. We couldn't be happier with the result.",
+      name: "Ryan Mitchell",
+      role: "Founder, Printgraphi",
+    },
     name: "Printgraphi",
     client: "Online printing marketplace",
     category: "Mobile App",
@@ -243,6 +276,17 @@ export const caseStudies: CaseStudy[] = [
   },
   {
     slug: "stockflow-pro",
+    results: [
+      { value: "1", label: "Account running several companies" },
+      { value: "5", label: "User roles, plus custom roles per company" },
+      { value: "8", label: "Modules: inventory, POS, purchasing, suppliers and more" },
+      { value: "1", label: "Place for inventory, purchasing, sales and reporting" },
+    ],
+    quote: {
+      text: "We needed a platform that could manage multiple businesses without making operations more complicated. Red Hive Digital understood the challenge from day one. They brought inventory, purchasing, sales, and reporting together in one place. Communication was excellent throughout development. The final platform exceeded our expectations.",
+      name: "James Bennett",
+      role: "Founder, StockFlow Pro",
+    },
     name: "StockFlow Pro",
     client: "Multi-company retail and wholesale",
     category: "SaaS",
@@ -309,6 +353,17 @@ export const caseStudies: CaseStudy[] = [
   },
   {
     slug: "flubr",
+    results: [
+      { value: "2", label: "Sides of the marketplace: brands and influencers" },
+      { value: "3", label: "User roles, including platform admins" },
+      { value: "8", label: "Core features, from bidding to escrow payments" },
+      { value: "1", label: "Place for campaigns, chat and payments" },
+    ],
+    quote: {
+      text: "Building a marketplace that works for both brands and influencers wasn't easy. Red Hive Digital made the entire process feel manageable. They delivered an intuitive platform with campaign management, messaging, and secure payments. The final product is exactly what we envisioned.",
+      name: "Alex Morgan",
+      role: "Founder, Flubr",
+    },
     name: "Flubr",
     client: "Influencer marketing startup",
     category: "Web App",
@@ -374,6 +429,17 @@ export const caseStudies: CaseStudy[] = [
   },
   {
     slug: "chat-portal-ai",
+    results: [
+      { value: "1", label: "Structured AI report for each finished conversation" },
+      { value: "3", label: "User roles: users, admins and team leads" },
+      { value: "8", label: "Core features, from real-time chat to the analyses library" },
+      { value: "Claude", label: "AI model behind every conversation analysis" },
+    ],
+    quote: {
+      text: "Red Hive Digital helped us turn a complex AI concept into a practical product. The conversation analysis and reporting features work exactly as we needed. Their technical expertise made all the difference.",
+      name: "Ethan Brooks",
+      role: "Founder, Chat Portal AI",
+    },
     name: "Chat Portal AI",
     client: "Conversation intelligence SaaS",
     category: "SaaS",
@@ -437,6 +503,17 @@ export const caseStudies: CaseStudy[] = [
   },
   {
     slug: "project-management-tool",
+    results: [
+      { value: "4", label: "User roles, from team members to billing owners" },
+      { value: "8", label: "Modules: workspaces, time tracking, analytics, billing and more" },
+      { value: "3+", label: "Ways to view tasks" },
+      { value: "1", label: "Platform for work, time and subscriptions" },
+    ],
+    quote: {
+      text: "We wanted to create more than just another task management tool. Red Hive Digital helped us build a complete platform with workspaces, time tracking, analytics, and subscription management. Their team was professional, responsive, and thoughtful throughout development. We're proud of what we've built together.",
+      name: "Christopher Reed",
+      role: "Founder, Project Management Tool",
+    },
     name: "Project Management Tool",
     client: "Project management SaaS company",
     category: "SaaS",
@@ -502,6 +579,17 @@ export const caseStudies: CaseStudy[] = [
   },
   {
     slug: "spendshift",
+    results: [
+      { value: "2 min", label: "To complete the spending audit" },
+      { value: "0", label: "Bank connections required" },
+      { value: "3", label: "User groups served" },
+      { value: "8", label: "Core features, from the audit to the paid report" },
+    ],
+    quote: {
+      text: "We wanted to make personal finance insights accessible without asking users to connect their bank accounts. Red Hive Digital understood our vision and created a clean, easy-to-use experience. We're really happy with how everything turned out.",
+      name: "Oliver James",
+      role: "Founder, SpendShift",
+    },
     name: "SpendShift",
     client: "Personal finance startup, Australia",
     category: "Web App",

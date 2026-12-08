@@ -341,16 +341,16 @@ const basePosts: Post[] = [
       },
       {
         type: "p",
-        text: "These figures are typical agency ranges for experienced design and engineering teams. Use them for planning. They aren't a quote, and your number will depend on scope, where the team is based, your timeline and how many decisions you've already made.",
+        text: "These figures are our typical ranges for experienced design and engineering work. Use them for planning. They aren't a quote, and your number will depend on scope, where the team is based, your timeline and how many decisions you've already made.",
       },
       { type: "h2", text: "Typical SaaS MVP cost ranges" },
       {
         type: "table",
         head: ["MVP scope", "What it usually includes", "Typical timeline", "Typical budget (USD)"],
         rows: [
-          ["Validation MVP", "One core workflow, basic auth, simple admin, Stripe checkout, responsive web app", "6 to 8 weeks", "$20,000 to $40,000"],
-          ["Standard B2B MVP", "Organisations and roles, two or three core workflows, subscriptions, dashboards, email notifications, a few integrations", "10 to 14 weeks", "$40,000 to $90,000"],
-          ["Complex MVP", "Real-time features, AI features, several user types, marketplace or payment flows, mobile app, compliance needs", "4 to 6 months", "$90,000 to $180,000+"],
+          ["Validation MVP", "One core workflow, basic auth, simple admin, Stripe checkout, responsive web app", "6 to 10 weeks", "$10,000 to $25,000"],
+          ["Standard B2B MVP", "Organisations and roles, two or three core workflows, subscriptions, dashboards, email notifications, a few integrations", "10 to 14 weeks", "$25,000 to $60,000"],
+          ["Complex MVP", "Real-time features, AI features, several user types, marketplace or payment flows, mobile app, compliance needs", "4 to 6 months", "$60,000 to $150,000+"],
         ],
       },
       {

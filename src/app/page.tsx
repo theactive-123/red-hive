@@ -33,7 +33,7 @@ export const metadata = pageMetadata({
 
 const homeFaqs = [
   { q: "What does Red Hive Digital build?", a: "Custom web applications, iOS and Android apps, and SaaS products, along with the APIs, cloud setup and AI features behind them. We work with founders building a first version and with companies replacing older software." },
-  { q: "How much does a custom app or SaaS product cost?", a: "It depends on scope, platforms and integrations. A focused MVP usually starts in the low tens of thousands of dollars and bigger platforms cost more. After a short call we send an estimate broken down by feature, so you can choose what to build first." },
+  { q: "How much does a custom app or SaaS product cost?", a: "It depends on scope, platforms and integrations. A focused MVP usually costs $10,000-$25,000 and bigger platforms cost more. After a short call we send an estimate broken down by feature, so you can choose what to build first." },
   { q: "How long until we launch?", a: "Most MVPs launch in 8 to 14 weeks. Bigger products ship in phases. You see working software every two weeks, so you can put it in front of users early." },
   { q: "Do I own the source code?", a: "Yes, all of it. Code, designs and infrastructure sit in your own accounts from the first commit. We're happy to sign an NDA before you share details." },
   { q: "Can you take over an existing project?", a: "Yes. We start with a code and architecture review, fix anything urgent, add tests and a deployment pipeline, and then carry on with a clear plan." },

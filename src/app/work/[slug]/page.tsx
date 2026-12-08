@@ -135,7 +135,7 @@ export default async function CasePage({ params }: PageProps<"/work/[slug]">) {
         <section className="theme-dark py-20 md:py-28">
           <div className="wrap">
             <h2 data-split className="display-md mb-14">
-              Results
+              By the numbers
             </h2>
             <dl className="grid gap-10 sm:grid-cols-2 lg:grid-cols-4">
               {c.results.map((r) => (

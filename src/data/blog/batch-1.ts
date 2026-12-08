@@ -9,7 +9,7 @@ export const blogBatch1: Post[] = [
     seoDescription:
       "Typical app development cost in the US for 2027: price ranges for MVPs, mid-size and complex apps, what drives the number and what upkeep really costs.",
     excerpt:
-      "Most apps land somewhere between $25,000 and $400,000, and screen count has little to do with where. Here are typical US ranges for 2027 and the decisions that move a project from one band to the next.",
+      "Most apps land somewhere between $10,000 and $150,000 or more, and screen count has little to do with where. Here are typical ranges for 2027 and the decisions that move a project from one band to the next.",
     date: "2026-12-10",
     readMinutes: 7,
     category: "Cost guides",
@@ -21,20 +21,20 @@ export const blogBatch1: Post[] = [
     body: [
       {
         type: "p",
-        text: "A focused app with one platform, its core flows and a simple admin typically costs $25,000 to $60,000 with a US team and takes 8 to 12 weeks. A mid-size product, meaning iOS and Android (or web plus mobile), several integrations and a proper admin panel, usually runs $60,000 to $150,000 over 3 to 6 months. Complex platforms with multi-tenant SaaS, compliance work, real-time features or many integrations start around $150,000 and regularly pass $400,000.",
+        text: "A focused app with one platform, its core flows and a simple admin typically costs $10,000 to $25,000 with our team and takes 6 to 10 weeks. A mid-size product, meaning iOS and Android (or web plus mobile), several integrations and a proper admin panel, usually runs $25,000 to $60,000 over 3 to 5 months. Complex platforms with multi-tenant SaaS, compliance work, real-time features or many integrations start around $60,000 and can pass $150,000.",
       },
       {
         type: "p",
-        text: "Those are typical US market ranges, not a quote. Your number depends on scope, team location and how many decisions are already made. The rest of this guide explains what pushes a project up or down so you can read any estimate, ours included, with a critical eye.",
+        text: "Those are our typical ranges, not a quote. Your number depends on scope, team location and how many decisions are already made. The rest of this guide explains what pushes a project up or down so you can read any estimate, ours included, with a critical eye.",
       },
       { type: "h2", text: "Typical app development cost ranges for 2027" },
       {
         type: "table",
-        head: ["Tier", "What it usually includes", "Typical US cost", "Typical timeline"],
+        head: ["Tier", "What it usually includes", "Typical cost", "Typical timeline"],
         rows: [
-          ["Focused MVP", "One platform, sign-up and login, the core workflow, payments if needed, a simple admin", "$25,000 to $60,000", "8 to 12 weeks"],
-          ["Mid-size product", "iOS and Android or web plus mobile, several third-party integrations, a full admin panel, notifications, analytics", "$60,000 to $150,000", "3 to 6 months"],
-          ["Complex platform", "Multi-tenant SaaS, compliance (HIPAA, financial data), real-time features, many integrations, multiple user roles", "$150,000 to $400,000+", "6 to 12 months"],
+          ["Focused MVP", "One platform, sign-up and login, the core workflow, payments if needed, a simple admin", "$10,000 to $25,000", "6 to 10 weeks"],
+          ["Mid-size product", "iOS and Android or web plus mobile, several third-party integrations, a full admin panel, notifications, analytics", "$25,000 to $60,000", "3 to 5 months"],
+          ["Complex platform", "Multi-tenant SaaS, compliance (HIPAA, financial data), real-time features, many integrations, multiple user roles", "$60,000 to $150,000+", "5 to 9 months"],
           ["Ongoing maintenance", "OS updates, security patches, dependency upgrades, bug fixes, small improvements", "Roughly 15% to 20% of the build cost per year", "Continuous"],
         ],
       },
@@ -90,7 +90,7 @@ export const blogBatch1: Post[] = [
       { type: "h2", text: "How team location changes the number" },
       {
         type: "p",
-        text: "Hourly rates vary a lot by region. These are typical ranges for experienced developers, and they move with seniority and specialty.",
+        text: "Hourly rates vary a lot by region. These are typical market ranges for experienced developers, and they move with seniority and specialty. Our own dedicated developers cost $4,000 to $8,000 per month.",
       },
       {
         type: "table",
@@ -142,10 +142,10 @@ export const blogBatch1: Post[] = [
         text: "An estimate that is one number on one page tells you very little. One with visible assumptions lets you decide what to cut and gives you a fair basis for comparing vendors.",
       },
       { type: "h2", text: "Common questions" },
-      { type: "h3", text: "Can I build an app for under $25,000?" },
+      { type: "h3", text: "Can I build an app for under $10,000?" },
       {
         type: "p",
-        text: "Sometimes. A no-code tool, a template, or a very small app with no back end can come in lower. Custom apps with user accounts, a database and an admin rarely do with a professional US team. If a quote is far below the ranges above, ask what has been left out.",
+        text: "Sometimes. A no-code tool, a template, or a very small app with no back end can come in lower. Custom apps with user accounts, a database and an admin rarely do with a professional team. If a quote is far below the ranges above, ask what has been left out.",
       },
       { type: "h3", text: "How accurate is a fixed-price quote?" },
       {
@@ -329,7 +329,7 @@ export const blogBatch1: Post[] = [
       { type: "h3", text: "What does a 12-week MVP cost?" },
       {
         type: "p",
-        text: "In the US market a focused MVP typically costs $25,000 to $60,000, depending on scope and team location. That is a planning range; a proper estimate depends on your feature list.",
+        text: "With our team a focused MVP typically costs $10,000 to $25,000, depending on scope. That is a planning range; a proper estimate depends on your feature list.",
       },
       {
         type: "p",
@@ -397,7 +397,7 @@ export const blogBatch1: Post[] = [
       },
       {
         type: "p",
-        text: "Using typical US market ranges, a mid-size app on both platforms lands around $60,000 to $150,000. Two native codebases push a project toward the top of that band or beyond it; a cross-platform build of the same scope tends to sit lower. The gap grows with the size of the interface and shrinks when most of the work is in the back end.",
+        text: "Using our typical ranges, a mid-size app on both platforms lands around $25,000 to $60,000. Two native codebases push a project toward the top of that band or beyond it; a cross-platform build of the same scope tends to sit lower. The gap grows with the size of the interface and shrinks when most of the work is in the back end.",
       },
       {
         type: "p",
@@ -524,7 +524,7 @@ export const blogBatch1: Post[] = [
       },
       {
         type: "p",
-        text: "In the US market, a focused first version for one workflow, such as last-mile proof of delivery, typically costs $25,000 to $60,000. A full product with a driver app, dispatch dashboard and several integrations sits around $60,000 to $150,000, and multi-tenant platforms that serve many shippers or 3PL clients run $150,000 to $400,000 or more. Those are planning ranges; a real estimate depends on your scope.",
+        text: "With our team, a focused first version for one workflow, such as last-mile proof of delivery with a driver app, typically costs $20,000 to $60,000 depending on integrations. A full product with dispatch, several integrations and a multi-tenant setup that serves many shippers or 3PL clients runs $60,000 to $150,000 or more. Those are planning ranges; a real estimate depends on your scope.",
       },
       { type: "h2", text: "Types of logistics software" },
       {
@@ -789,7 +789,7 @@ export const blogBatch1: Post[] = [
       },
       {
         type: "p",
-        text: "Compliance work moves a project up the cost scale. Using typical US market ranges, many healthcare products land in the mid-size band of $60,000 to $150,000, and multi-facility platforms with integrations, detailed audit requirements and many roles often fall in the complex band of $150,000 to $400,000 or more. Exact numbers depend on scope. Our [healthcare industry page](/industries/healthcare) covers the kinds of products we see most.",
+        text: "Compliance work moves a project up the cost scale. Using our typical ranges, many healthcare products land at $20,000 to $60,000 depending on integrations, and multi-facility platforms with integrations, detailed audit requirements and many roles often fall in the complex band of $60,000 to $150,000 or more. Exact numbers depend on scope. Our [healthcare industry page](/industries/healthcare) covers the kinds of products we see most.",
       },
       { type: "h2", text: "Common questions" },
       { type: "h3", text: "Can a developer make my app HIPAA certified?" },
@@ -916,11 +916,11 @@ export const blogBatch1: Post[] = [
       { type: "h2", text: "A worked example" },
       {
         type: "p",
-        text: "Imagine three vendors quoting the same mid-size web app. The onshore team estimates 900 hours at $150, about $135,000. The nearshore team estimates 1,000 hours at $70, about $70,000. The offshore team estimates 1,100 hours at $40, about $44,000. On paper the offshore option wins easily.",
+        text: "Imagine three vendors quoting the same mid-size web app. The onshore team estimates 600 hours at $150, about $90,000. The nearshore team estimates 650 hours at $70, about $45,500. The offshore team estimates 700 hours at $40, about $28,000. On paper the offshore option wins easily.",
       },
       {
         type: "p",
-        text: "Now add what the quotes leave out. If the offshore engagement needs a product manager on your side for 20 hours a week over six months, that is roughly 500 hours of someone's time. If a quarter of the features need a second pass because the specs were read differently than intended, the hours grow again. The gap narrows, though it may well not close. For a well-specified project with a strong internal lead, offshore can still be the best value. For a vague idea that will change weekly, the onshore or nearshore quote may cost less in the end.",
+        text: "Now add what the quotes leave out. If the offshore engagement needs a product manager on your side for 20 hours a week over five months, that is roughly 430 hours of someone's time. If a quarter of the features need a second pass because the specs were read differently than intended, the hours grow again. The gap narrows, though it may well not close. For a well-specified project with a strong internal lead, offshore can still be the best value. For a vague idea that will change weekly, the onshore or nearshore quote may cost less in the end.",
       },
       {
         type: "p",

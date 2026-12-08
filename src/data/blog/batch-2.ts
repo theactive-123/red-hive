@@ -419,21 +419,21 @@ export const blogBatch2: Post[] = [
       { type: "h2", text: "Typical costs and timelines" },
       {
         type: "p",
-        text: "These are typical US market ranges for the software itself. A real estimate depends on scope, and fintech projects tend to sit toward the upper end of each band because of compliance work, partner integrations and testing.",
+        text: "These are our typical ranges for the software itself. A real estimate depends on scope, and fintech projects tend to sit toward the upper end of each band because of compliance work, partner integrations and testing.",
       },
       {
         type: "table",
         head: ["Scope", "Typical range", "Timeline"],
         rows: [
-          ["Focused MVP: one platform, core flows, simple admin", "$25k to $60k", "8 to 12 weeks"],
-          ["Mid-size product: web and mobile, partner integrations, admin console", "$60k to $150k", "3 to 6 months"],
-          ["Complex platform: ledgers, multiple partners, real-time monitoring", "$150k to $400k+", "6 to 12 months"],
+          ["Focused MVP: one platform, core flows, simple admin", "$10k to $25k", "6 to 10 weeks"],
+          ["Mid-size product: web and mobile, partner integrations, admin console", "$25k to $60k", "3 to 5 months"],
+          ["Complex platform: ledgers, multiple partners, real-time monitoring", "$60k to $150k+", "5 to 9 months"],
           ["Ongoing maintenance", "About 15% to 20% of the build cost per year", "Ongoing"],
         ],
       },
       {
         type: "p",
-        text: "Budget separately for partner fees (per verification, per linked account, per transaction), legal review, security testing and any audits your partners require. Those vary widely, so get quotes early. Hourly rates also vary: roughly $120 to $200 for US onshore teams, $50 to $90 nearshore and $25 to $60 offshore.",
+        text: "Budget separately for partner fees (per verification, per linked account, per transaction), legal review, security testing and any audits your partners require. Those vary widely, so get quotes early. Market hourly rates also vary: roughly $120 to $200 for US onshore teams, $50 to $90 nearshore and $25 to $60 offshore.",
       },
       { type: "h2", text: "Start with the smallest regulated footprint" },
       {
@@ -550,7 +550,7 @@ export const blogBatch2: Post[] = [
       { type: "h2", text: "Cost and timeline differences" },
       {
         type: "p",
-        text: "Using typical US market ranges, a focused MVP on one platform with core flows and a simple admin runs about $25k to $60k over 8 to 12 weeks. Adding a second platform, or doing web and mobile together, moves most products into the mid-size range of $60k to $150k over 3 to 6 months. These are ranges; your estimate depends on scope.",
+        text: "Using our typical ranges, a focused MVP on one platform with core flows and a simple admin runs about $10k to $25k over 6 to 10 weeks. Adding a second platform, or doing web and mobile together, moves most products into the mid-size range of $25k to $60k over 3 to 5 months. These are ranges; your estimate depends on scope.",
       },
       {
         type: "p",
@@ -882,7 +882,7 @@ export const blogBatch2: Post[] = [
       { type: "h2", text: "Rough budget math" },
       {
         type: "p",
-        text: "Whichever model you pick, cost comes down to hours multiplied by rates. Typical US market rates are $120 to $200 an hour for onshore teams, $50 to $90 nearshore in Latin America and $25 to $60 offshore. A focused MVP of one platform with core flows and a simple admin usually lands between $25k and $60k over 8 to 12 weeks. A mid-size product with web and mobile, integrations and an admin panel runs $60k to $150k over 3 to 6 months. These are ranges, and a real estimate depends on scope.",
+        text: "Whichever model you pick, cost comes down to hours multiplied by rates. Typical US market rates are $120 to $200 an hour for onshore teams, $50 to $90 nearshore in Latin America and $25 to $60 offshore; our dedicated developers cost $4k to $8k per month. With our team, a focused MVP of one platform with core flows and a simple admin usually lands between $10k and $25k over 6 to 10 weeks. A mid-size product with web and mobile, integrations and an admin panel runs $25k to $60k over 3 to 5 months. These are ranges, and a real estimate depends on scope.",
       },
       {
         type: "p",
@@ -891,11 +891,11 @@ export const blogBatch2: Post[] = [
       { type: "h2", text: "A worked example" },
       {
         type: "p",
-        text: "Here is a hypothetical to show how the same project plays out under each model. A discovery phase estimates a web MVP at 600 to 750 hours. With a nearshore team at $70 an hour, that is roughly $42k to $52.5k on time and materials, inside the typical $25k to $60k MVP range.",
+        text: "Here is a hypothetical to show how the same project plays out under each model. A discovery phase estimates a web MVP at 400 to 550 hours. With a team billing $40 an hour, that is roughly $16k to $22k on time and materials, inside the typical $10k to $25k MVP range.",
       },
       {
         type: "p",
-        text: "A fixed-price quote for the same scope would usually be pitched at or above the top of that range, because the vendor is pricing in the chance that it runs long. If the work lands at 650 hours, the time and materials client pays about $45.5k and the fixed-price client pays the full quote. If an integration turns out to be much harder than expected and the work reaches 850 hours, the time and materials client pays about $59.5k and the fixed-price client pays nothing extra, unless the overrun came from a change they requested.",
+        text: "A fixed-price quote for the same scope would usually be pitched at or above the top of that range, because the vendor is pricing in the chance that it runs long. If the work lands at 450 hours, the time and materials client pays about $18k and the fixed-price client pays the full quote. If an integration turns out to be much harder than expected and the work reaches 650 hours, the time and materials client pays about $26k and the fixed-price client pays nothing extra, unless the overrun came from a change they requested.",
       },
       {
         type: "p",
@@ -1088,7 +1088,7 @@ export const blogBatch2: Post[] = [
       },
       {
         type: "p",
-        text: "A large gap between quotes usually means the firms understood different scopes, so ask each one to list their assumptions. Use the shared market ranges as a sanity check too: a focused MVP typically runs $25k to $60k, a mid-size product $60k to $150k, and a complex platform $150k to $400k or more. These are ranges, not quotes. Finally, weigh how each firm made you feel during the sales process. Were answers clear and prompt? Did they admit what they didn't know? The way a team communicates before you sign is usually the best version of how it will communicate during the project.",
+        text: "A large gap between quotes usually means the firms understood different scopes, so ask each one to list their assumptions. Use our typical ranges as a sanity check too: a focused MVP typically runs $10k to $25k, a mid-size product $25k to $60k, and a complex platform $60k to $150k or more. These are ranges, not quotes. Finally, weigh how each firm made you feel during the sales process. Were answers clear and prompt? Did they admit what they didn't know? The way a team communicates before you sign is usually the best version of how it will communicate during the project.",
       },
       { type: "h2", text: "How we answer these ourselves" },
       {
@@ -1222,7 +1222,7 @@ export const blogBatch2: Post[] = [
       { type: "h2", text: "Costs and timelines" },
       {
         type: "p",
-        text: "Using typical US market ranges: a focused telehealth MVP on one platform with booking, intake, video visits and a simple admin usually sits at the top of the $25k to $60k band, or above it, over 8 to 12 weeks, because security work adds effort. A product with patient mobile apps, a provider web portal and EHR or payment integrations typically falls in the $60k to $150k range over 3 to 6 months. Multi-organisation platforms with real-time features, many integrations and formal compliance programs reach $150k to $400k or more over 6 to 12 months. These are ranges; your scope sets the real number.",
+        text: "Using our typical ranges: a focused telehealth MVP on one platform with booking, intake, video visits and a simple admin usually sits at the top of the $10k to $25k band, or above it, over 6 to 10 weeks, because security work adds effort. A product with patient mobile apps, a provider web portal and EHR or payment integrations typically falls in the $25k to $60k range over 3 to 5 months. Multi-organisation platforms with real-time features, many integrations and formal compliance programs reach $60k to $150k or more over 5 to 9 months. These are ranges; your scope sets the real number.",
       },
       {
         type: "p",
