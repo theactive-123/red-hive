@@ -59,7 +59,7 @@ export default function WebApp({ className = "" }: { className?: string }) {
         <circle cx="62" cy="56" r="4.5" fill="#D9DAE0" />
         <circle cx="76" cy="56" r="4.5" fill="#D9DAE0" />
         <rect x="200" y="48" width="240" height="16" rx="8" fill="#FFFFFF" />
-        <text x="320" y="60" textAnchor="middle" fontFamily={F} fontSize="10" fill="#9093A1">app.yourcompany.com/orders</text>
+        <text x="320" y="60" textAnchor="middle" fontFamily={F} fontSize="10" fill="#9093A1">example.com/orders</text>
         <rect x="30" y="72" width="130" height="368" fill="#F3F3F5" />
       </g>
       <g className="w-side" fontFamily={F} fontSize="12">

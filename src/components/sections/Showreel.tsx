@@ -38,7 +38,7 @@ export default function Showreel() {
             <div key={ci} data-reel-col={ci} className="flex flex-col gap-4 will-change-transform md:gap-6">
               {col.map((t) => (
                 <div key={t.src} className="relative aspect-[6/5] w-full shrink-0 overflow-hidden">
-                  <Image src={t.src} alt={t.alt} fill sizes="33vw" className="object-cover" />
+                  <Image src={t.src} alt={t.alt} width={1200} height={900} sizes="33vw" className="absolute inset-0 h-full w-full object-cover" />
                 </div>
               ))}
             </div>

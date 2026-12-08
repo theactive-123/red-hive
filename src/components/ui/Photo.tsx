@@ -25,10 +25,11 @@ export default function Photo({
           <Image
             src={src}
             alt={alt}
-            fill
+            width={1600}
+            height={1200}
             priority={priority}
             sizes={sizes}
-            className={`object-cover ${hoverZoom ? "transition-transform duration-[1.4s] ease-out-expo group-hover:scale-[1.05]" : ""}`}
+            className={`absolute inset-0 h-full w-full object-cover ${hoverZoom ? "transition-transform duration-[1.4s] ease-out-expo group-hover:scale-[1.05]" : ""}`}
           />
         </div>
       </div>

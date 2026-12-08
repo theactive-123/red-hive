@@ -15,7 +15,7 @@ export const navServices = [
 
 type Pair = readonly [string, string];
 export const navTechGroups: { label: string; items: readonly Pair[] }[] = [
-  { label: "Frontend", items: [["react", "React"], ["nextjs", "Next.js"], ["vuejs", "Vue.js"], ["angular", "Angular"], ["typescript", "TypeScript"]] },
+  { label: "Frontend", items: [["react", "React"], ["nextjs", "Next.js"], ["vuejs", "Vue.js"], ["nuxt", "Nuxt"], ["angular", "Angular"], ["typescript", "TypeScript"]] },
   { label: "Mobile", items: [["flutter", "Flutter"], ["react-native", "React Native"], ["swift", "Swift / iOS"], ["kotlin", "Kotlin / Android"], ["ionic", "Ionic"]] },
   { label: "Backend", items: [["nodejs", "Node.js"], ["nestjs", "NestJS"], ["python", "Python"], ["django", "Django"], ["fastapi", "FastAPI"], ["laravel", "Laravel"], ["dotnet", ".NET"], ["golang", "Go"], ["graphql", "GraphQL"]] },
   { label: "Data", items: [["postgresql", "PostgreSQL"], ["mongodb", "MongoDB"], ["mysql", "MySQL"], ["redis", "Redis"], ["firebase", "Firebase"], ["supabase", "Supabase"]] },

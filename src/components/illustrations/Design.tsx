@@ -119,7 +119,7 @@ export default function Design({ className = "" }: { className?: string }) {
 
       <g className="d-note" opacity="0" fontFamily={F}>
         <rect x="200" y="420" width="190" height="34" rx="8" fill="#00020A" />
-        <text x="295" y="441" textAnchor="middle" fontSize="11" fill="#FFFFFF">Tested with 6 users ✓</text>
+        <text x="295" y="441" textAnchor="middle" fontSize="11" fill="#FFFFFF">Usability test ✓</text>
       </g>
     </svg>
   );

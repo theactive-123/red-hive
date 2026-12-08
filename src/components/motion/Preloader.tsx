@@ -87,7 +87,7 @@ export default function Preloader() {
       <div className="flex h-full flex-col items-center justify-center gap-8">
         <div className="overflow-hidden">
           <span data-pl-in className="flex items-center gap-4">
-            <Image src="/mark.png" alt="" width={128} height={128} priority className="h-12 w-12" />
+            <Image src="/mark.png" alt="Red Hive Digital" width={128} height={128} priority className="h-12 w-12" />
             <span className="font-display text-2xl font-bold leading-tight">Red Hive Digital</span>
           </span>
         </div>

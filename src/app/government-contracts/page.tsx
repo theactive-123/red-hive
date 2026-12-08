@@ -180,8 +180,10 @@ export default function GovernmentPage() {
               We bid directly on solicitations, work under small-purchase thresholds and task orders, and team with prime contractors as a subcontractor.
             </p>
             <dl data-reveal className="mt-10 space-y-4">
-              {govProfile.uei && (
+              {govProfile.uei ? (
                 <div className="flex gap-4"><dt className="w-28 text-muted">SAM UEI</dt><dd className="font-semibold">{govProfile.uei}</dd></div>
+              ) : (
+                <div className="flex gap-4"><dt className="w-28 shrink-0 text-muted">SAM.gov</dt><dd className="font-semibold">Registration in progress. UEI and CAGE code will be listed here once issued.</dd></div>
               )}
               {govProfile.cage && (
                 <div className="flex gap-4"><dt className="w-28 text-muted">CAGE code</dt><dd className="font-semibold">{govProfile.cage}</dd></div>

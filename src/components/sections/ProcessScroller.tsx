@@ -54,9 +54,10 @@ export default function ProcessScroller({ title = "How a project runs" }: { titl
               </div>
               <p className="text-lg leading-relaxed text-muted">{s.text}</p>
             </div>
-            <div className="flex items-center bg-snow p-6">
+            <figure className="flex flex-col justify-center gap-3 bg-snow p-6">
               <Illustration name={scenes[i]} className="h-auto w-full" />
-            </div>
+              <figcaption className="text-xs text-muted">Illustration</figcaption>
+            </figure>
           </li>
         ))}
         <li aria-hidden className="w-1 shrink-0" />

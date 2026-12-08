@@ -6,7 +6,7 @@ export default function Phone({ src, alt, className = "w-[260px]", priority = fa
     <div className={`relative shrink-0 ${className}`}>
       <div className="relative aspect-[9/19.5] rounded-[14%/6.5%] bg-[#0b0b0f] p-[3.2%] shadow-[0_40px_70px_-30px_rgba(0,2,10,0.55),inset_0_0_0_1.5px_rgba(255,255,255,0.08)]">
         <div className="relative h-full w-full overflow-hidden rounded-[11.5%/5.3%] bg-white">
-          <Image src={src} alt={alt} fill sizes="300px" priority={priority} className="object-cover object-top" />
+          <Image src={src} alt={alt} width={390} height={845} sizes="300px" priority={priority} className="absolute inset-0 h-full w-full object-cover object-top" />
         </div>
         {/* side buttons */}
         <span className="absolute -left-[1.5%] top-[18%] h-[6%] w-[1.5%] rounded-l bg-[#1a1a20]" />

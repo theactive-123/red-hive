@@ -47,8 +47,9 @@ export const technologiesA: Technology[] = [
     color: "#E1013B",
     tagline: "React with server rendering, for apps that need search traffic.",
     seoTitle: "Next.js Development Company | Hire Next.js Developers",
+    h1: "Next.js development company",
     seoDescription:
-      "Hire Next.js developers to build SEO-friendly websites, SaaS apps and online stores using server components, server rendering and headless CMS integrations.",
+      "Red Hive Digital is a Next.js development company building fast, SEO-friendly SaaS apps, marketing sites and headless stores. Hire Next.js developers in the US.",
     intro: [
       "Next.js is what we start with when a product needs to rank on Google and also has a logged-in app behind it. Marketing pages, docs and the blog are rendered on the server or at build time, and the dashboard lives in the same repo. One deploy, one design system, one set of components.",
       "We build on the App Router with TypeScript and decide the caching strategy early, because that's where most Next.js performance problems come from. We connect it to headless CMSs, Shopify or your own APIs. For hosting we'll use Vercel when it makes sense and AWS or a plain Node server when cost, compliance or data residency say otherwise. This site, for what it's worth, is built on Next.js.",
@@ -74,8 +75,54 @@ export const technologiesA: Technology[] = [
       { q: "Can Next.js handle the back end too?", a: "For a lot of products, yes. Route handlers and server actions cover APIs, forms and webhooks, and Prisma connects straight to Postgres. Once you have heavy background jobs, queues or several client apps using the same API, we split the back end into its own Node.js or Python service." },
       { q: "Do we have to host on Vercel?", a: "No. Vercel is convenient and we use it often, but Next.js runs on any Node server, in Docker on AWS, Google Cloud or Azure, and on most managed hosts. At high traffic Vercel can get expensive, so we'll compare the options against your expected usage." },
       { q: "Can you migrate our existing site to Next.js?", a: "Yes. We migrate route by route, keep your existing URLs, and add redirects where URLs have to change so you don't lose rankings. Content can move into a headless CMS at the same time if your editors need one. Most migrations happen with no downtime." },
+      { q: "How much does it cost to build a Next.js application?", a: "It depends on scope more than on the framework. As a rough guide to US market pricing, a focused MVP with sign-up, a core workflow, billing and an admin view usually lands between $25,000 and $60,000. A marketing site on a headless CMS costs less, and a multi-tenant SaaS with integrations costs more. We give a fixed quote or a monthly team estimate after a short discovery call, and final pricing always depends on what we agree to build." },
+      { q: "Should a new project use the App Router or the Pages Router?", a: "The App Router, in almost every case. It's where new Next.js features land, server components cut the amount of JavaScript sent to the browser, and layouts make shared navigation simpler. We still maintain Pages Router apps and only migrate them when there's a clear payoff, such as a slow page or a feature the old router can't support well." },
+      { q: "What should we look for in a Next.js development company?", a: "Ask how they decide between static, cached and dynamic rendering, because that choice drives both speed and hosting cost. Ask how they protect server actions and API routes, how they handle redirects during a migration, and who owns the repository and hosting accounts. A good team will show you a real project's structure and explain the trade-offs in plain terms. You should own the code and every account from day one." },
     ],
     related: ["react", "typescript", "nodejs"],
+    deepDive: [
+      {
+        title: "What we build with Next.js",
+        paragraphs: [
+          "Most of our Next.js work falls into three groups. The first is SaaS products where the public site and the logged-in app share one codebase: pricing, docs and blog pages are pre-rendered for search, and the dashboard runs behind sign-in with the same components and design tokens. This is the core of our [SaaS development](/services/saas-development) and [web application development](/services/web-application-development) work.",
+          "The second is content-heavy marketing sites that need to rank and load quickly, usually on a headless CMS so editors can publish without a developer. The third is headless commerce, where product and category pages render on the server from Shopify or a custom catalog, and the cart and checkout stay fast on mobile. That overlaps with our [e-commerce development](/services/ecommerce-development) service.",
+          "Next.js is not always the right call. If the whole product sits behind a login and nothing needs to be indexed, a plain [React](/technologies/react) app built with Vite has fewer moving parts and cheaper hosting. If your team already works in Vue, [Nuxt](/technologies/nuxt) gives you the same server rendering model. We'll say so during scoping.",
+        ],
+      },
+      {
+        title: "How we structure a Next.js project",
+        paragraphs: [
+          "We use the App Router with route groups that split the marketing site from the app, so each side gets its own layout, caching rules and auth checks. Components are server components by default. We only mark a component as a client component when it needs state, effects or browser APIs, which keeps the JavaScript sent to the browser small.",
+          "Data access lives in server-only modules, never in components that might end up in the client bundle. Every input from a form, URL or webhook is validated with Zod at the boundary. We decide caching per route early in the project: fully static, cached with tag-based revalidation when the CMS publishes, or dynamic on every request. Most Next.js performance and billing surprises come from getting that decision wrong.",
+          "Every pull request gets type checks, linting, unit tests in Vitest and a preview deployment, and Playwright covers the flows that make money, like sign-up and checkout. You can click through each change before it merges. Our [process](/process) page explains how sprints, demos and releases fit together.",
+        ],
+      },
+      {
+        title: "Performance, SEO and security",
+        paragraphs: [
+          "On the SEO side we generate titles, descriptions and canonical URLs per page with the Metadata API, build the sitemap and robots file from the same data as the routes, and add JSON-LD structured data for articles, products, FAQs and organisation details. Images go through next/image with correct sizes, and fonts load through next/font so text doesn't shift when it appears. After launch we watch Core Web Vitals in Search Console and real user data rather than only lab scores.",
+          "For speed, we keep large client libraries out of shared layouts, stream slow sections with Suspense so the rest of the page shows first, and check bundle size on each release. For security, we treat every server action and route handler as a public endpoint: each one checks the session and permissions itself instead of trusting middleware alone. The middleware authorization bypass disclosed in 2025 is a good reminder of why. We also set security headers and a content security policy, keep secrets in server-only environment variables, and apply framework patches promptly.",
+        ],
+      },
+      {
+        title: "How our team works with you",
+        paragraphs: [
+          "The engineers on a Next.js project are React developers first. They know how the framework renders and caches, and they also write the API, database schema and deployment setup, so one small team can own a feature from database to browser. A project lead joins your Slack or Teams channel, and you see working software every sprint.",
+          "You own the repository, hosting accounts and domains from the first day. When the project wraps up or your in-house team takes over, we hand over architecture notes, environment setup steps and a list of known trade-offs. Ongoing updates and framework upgrades can continue under [maintenance and support](/services/maintenance-support).",
+        ],
+      },
+    ],
+    projects: [
+      { title: "SaaS dashboards", text: "The kind of product Next.js suits well: workspaces, billing and analytics behind a login, with an indexable marketing site in the same repo. See Project Management Tool for an example of this type of SaaS.", href: "/work/project-management-tool" },
+      { title: "Two-sided marketplaces", text: "Platforms like Flubr, where public listing pages benefit from server rendering and the brand and creator dashboards sit behind sign-in.", href: "/work/flubr" },
+      { title: "Lead-generation web apps", text: "Quiz-style tools like SpendShift, where a fast first load and shareable result pages decide how many visitors finish.", href: "/work/spendshift" },
+    ],
+    engagement: [
+      { title: "Dedicated Next.js team", text: "One or more developers work only on your product, in your sprints and tools, with a project lead on our side. Typical US market rates for a dedicated developer run roughly $8,000 to $16,000 per month depending on seniority. Best for products with a long roadmap." },
+      { title: "Fixed-scope project", text: "We agree on features, milestones and a price up front, then deliver in sprints with a demo at each milestone. A typical [MVP](/services/mvp-development) falls in the $25,000 to $60,000 range in the US market. Final pricing depends on scope." },
+      { title: "Team augmentation", text: "Add one or two Next.js developers to your existing team. They follow your conventions, join your code review and open their first pull request in the first week. Billed monthly at the same kind of rates as a dedicated developer." },
+      { title: "Code audit or rescue", text: "A one to two week review of rendering, caching, security, bundle size and SEO, ending in a written, prioritised fix list. Audits typically cost $3,000 to $8,000. If the project is stuck, we can then fix it ourselves. [Contact us](/contact) for a quote based on your scope." },
+    ],
   },
   {
     slug: "vuejs",
@@ -84,12 +131,12 @@ export const technologiesA: Technology[] = [
     icon: "siVuedotjs",
     color: "#4FC08D",
     tagline: "Easy to learn, and pairs well with Laravel.",
-    seoTitle: "Vue.js Development Company | Hire Vue & Nuxt Developers",
+    seoTitle: "Vue.js Development Company | Hire Vue Developers",
     seoDescription:
-      "Red Hive Digital builds Vue.js and Nuxt web apps, dashboards and SPAs. Hire Vue developers for new builds, Vue 2 to Vue 3 migrations and extra team capacity.",
+      "Red Hive Digital is a Vue.js development company building Vue 3 web apps, dashboards and SPAs. Hire Vue developers for new builds and Vue 2 to Vue 3 migrations.",
     intro: [
       "Vue is quick to pick up, which matters when your back-end developers will also be working on the front end. Template, script and styles sit in one file, and the Composition API holds up fine as an app grows. It's also good for modernising a server-rendered app gradually: you can drop Vue into one page and leave the rest alone.",
-      "We build with Vue 3, TypeScript, Pinia and Vite, and reach for Nuxt when pages need server rendering for SEO. A lot of our Vue work right now is Vue 2 to Vue 3 migration. Vue 2 stopped getting security updates at the end of 2023, and many apps still run on it. We upgrade in stages and replace the plugins that never got a Vue 3 version.",
+      "We build with Vue 3, TypeScript, Pinia and Vite, and reach for [Nuxt](/technologies/nuxt) when pages need server rendering for SEO. A lot of our Vue work right now is Vue 2 to Vue 3 migration. Vue 2 stopped getting security updates at the end of 2023, and many apps still run on it. We upgrade in stages and replace the plugins that never got a Vue 3 version.",
     ],
     offerings: [
       { title: "Vue 3 single-page applications", text: "SPAs with Vue Router, Pinia and typed API clients, for products that live behind a login." },
@@ -113,7 +160,91 @@ export const technologiesA: Technology[] = [
       { q: "When do you use Nuxt instead of plain Vue?", a: "When pages need to show up in search, load fast for first-time visitors, or show proper previews when shared on social media. For an app that's entirely behind a login, a Vue SPA built with Vite is simpler and cheaper to host." },
       { q: "Can you add Vue to our existing server-rendered site?", a: "Yes. Vue can mount on just part of a page, so we can make a form, a filter panel or a dashboard interactive and leave your Laravel, Django or Rails templates as they are." },
     ],
-    related: ["typescript", "laravel", "react"],
+    related: ["nuxt", "typescript", "laravel"],
+  },
+  {
+    slug: "nuxt",
+    name: "Nuxt",
+    category: "frontend",
+    icon: "siNuxt",
+    color: "#00DC82",
+    tagline: "Vue with server rendering, for sites and apps that need to rank.",
+    seoTitle: "Hire Nuxt Developers: Nuxt.js Development Company",
+    h1: "Hire Nuxt developers",
+    seoDescription:
+      "Hire Nuxt developers from Red Hive Digital to build fast, SEO-friendly Vue sites, SaaS apps and storefronts, or to migrate Nuxt 2 projects to Nuxt 3 and 4.",
+    intro: [
+      "Nuxt is the framework we use when a Vue product needs pages that search engines can read and first-time visitors can load quickly. It adds server rendering, file-based routing and a built-in server layer to Vue, so the marketing pages, the content and the logged-in app can live in one project and share the same components.",
+      "Our Nuxt developers work in Nuxt 3 and 4 with TypeScript, Pinia and Nuxt UI or Tailwind, and deploy to Vercel, Netlify, Cloudflare or a plain Node server depending on your budget and compliance needs. We build new Nuxt products, take over existing ones, and migrate Nuxt 2 apps, which stopped receiving updates in mid-2024. You can hire a full team from us or add one developer to the team you already have.",
+    ],
+    offerings: [
+      { title: "Nuxt web applications", text: "Customer portals, booking tools and SaaS front ends with server-rendered public pages and an app behind sign-in." },
+      { title: "SEO-focused marketing sites", text: "Pre-rendered pages with per-page meta tags, structured data, sitemaps and clean URLs that are easy for Google to crawl." },
+      { title: "Headless storefronts", text: "Shopify or custom catalogs rendered on the server, so product pages are indexed and load quickly on mobile." },
+      { title: "Content sites with Nuxt Content or a CMS", text: "Docs, blogs and knowledge bases written in Markdown or managed in Strapi, Sanity or Storyblok." },
+      { title: "Nuxt 2 to Nuxt 3/4 migration", text: "Moving from Vue 2 and the old Nuxt module system to Vue 3, Nitro and the Composition API, step by step." },
+      { title: "Dedicated Nuxt developers", text: "Developers who join your repo and sprints, follow your conventions and ship in the first week." },
+    ],
+    benefits: [
+      { title: "Search-friendly by default", text: "Pages arrive as complete HTML, and useSeoMeta makes per-page titles and descriptions easy to manage." },
+      { title: "Rendering per route", text: "Route rules let one app mix static pages, cached pages and fully dynamic pages without separate projects." },
+      { title: "Less boilerplate", text: "Auto-imports, file-based routing and a built-in server folder mean less setup code to write and review." },
+      { title: "Deploy almost anywhere", text: "The Nitro server engine builds for Node, serverless platforms and edge runtimes from the same codebase." },
+    ],
+    toolkit: ["Vue 3", "TypeScript", "Pinia", "Nitro", "Nuxt UI", "Tailwind CSS", "Nuxt Content", "@nuxt/image", "VueUse", "Vitest"],
+    useCases: ["SaaS front ends with public marketing pages", "Content-heavy marketing sites", "Headless e-commerce", "Customer portals", "Documentation and help centers"],
+    faqs: [
+      { q: "What should I look for when hiring a Nuxt developer?", a: "Strong Vue 3 and Composition API skills come first. Beyond that, a good Nuxt developer understands where code runs: what happens on the server, what happens in the browser, and how to avoid hydration mismatches. Ask how they would use useFetch versus $fetch, how they keep secrets in runtime config out of the client bundle, and how they would cache a page with route rules. Experience deploying Nitro to your hosting platform, writing tests with Vitest and Playwright, and migrating Nuxt 2 code are all good signs. A short paid trial task tells you more than an interview." },
+      { q: "Nuxt vs Next.js: which should we choose?", a: "They solve the same problem for different libraries. Nuxt is built on Vue and Next.js is built on React, and both give you server rendering, static generation, file-based routing and a server layer for APIs. Pick the one that matches your team's skills and your existing code. Next.js has the bigger ecosystem and more developers to hire from. Nuxt tends to need less configuration and is a natural fit for teams already using Vue or Laravel. We build with both and will recommend one honestly." },
+      { q: "How much does it cost to hire Nuxt developers?", a: "Typical US market rates for a dedicated Nuxt developer run roughly $8,000 to $16,000 per month, depending on seniority and how much back-end work is involved. A fixed-scope MVP usually falls between $25,000 and $60,000, and a code audit between $3,000 and $8,000. Final pricing depends on scope, and we give you a written estimate after a discovery call." },
+      { q: "Our app is still on Nuxt 2. What should we do?", a: "Plan a migration. Nuxt 2 reached end of life in June 2024, so it no longer gets security fixes, and it depends on Vue 2, which is also out of support. We start with an inventory of modules and plugins, replace the ones that never got a Nuxt 3 version, then migrate pages and stores in stages so features can keep shipping." },
+      { q: "Is Nuxt good for SEO?", a: "Yes. Server rendering or pre-rendering sends search engines complete HTML, and Nuxt has built-in helpers for meta tags, canonical URLs and Open Graph images. Modules for sitemaps and robots files cover the rest. Good rankings still depend on content and links, but Nuxt removes the technical blockers a client-only Vue app can have." },
+      { q: "Can Nuxt handle the back end too?", a: "For many products, yes. The server folder runs on Nitro and handles API routes, form posts and webhooks next to your pages. When a product needs heavy background jobs or serves several client apps, we move the back end into a separate Node.js, Laravel or Python service and keep Nuxt as the front end." },
+      { q: "How quickly can a Nuxt developer start?", a: "Usually within one to two weeks of agreeing on scope. They join your GitHub, Slack and project board and work in your sprints, or we run the project with our own project lead if you'd rather hand it over." },
+    ],
+    related: ["vuejs", "nodejs", "typescript"],
+    deepDive: [
+      {
+        title: "What we build with Nuxt",
+        paragraphs: [
+          "We use Nuxt for Vue projects where at least part of the product has to be found in search or shared on social media. A common case is a SaaS product whose pricing, feature and blog pages need to rank, with the dashboard behind sign-in in the same repo. Another is a content or documentation site where editors publish often and pages must stay fast. We also build headless storefronts where product pages render on the server and the cart works like an app. These sit within our [web application development](/services/web-application-development) and [SaaS development](/services/saas-development) services.",
+          "If your product is entirely behind a login, plain [Vue.js](/technologies/vuejs) with Vite is often simpler and cheaper to host, and we'll recommend that instead. If your team works in React, the equivalent framework is [Next.js](/technologies/nextjs).",
+        ],
+      },
+      {
+        title: "How we structure a Nuxt project",
+        paragraphs: [
+          "We keep the default Nuxt folder layout so any Nuxt developer can find their way around, and split larger products into Nuxt layers, for example a shared UI layer used by both the marketing site and the app. Data fetching goes through useFetch or useAsyncData in pages so results are fetched once on the server and reused in the browser, instead of being requested twice. Typed API clients and Zod schemas keep the front end and the server routes in agreement.",
+          "Rendering is decided per route with route rules: marketing pages pre-rendered at build time, listing pages cached and refreshed on a schedule, and account pages rendered on demand or only in the browser. Secrets live in private runtime config, never in the public part that ships to the browser. Server routes check the session and permissions on every request.",
+          "Every pull request runs type checks, linting, Vitest unit tests and a preview deployment, with Playwright covering sign-up, checkout and the main workflow. Our [process](/process) page shows how sprints and releases work.",
+        ],
+      },
+      {
+        title: "Performance and SEO in Nuxt",
+        paragraphs: [
+          "For search, we set titles, descriptions, canonical URLs and Open Graph tags per page with useSeoMeta, generate sitemaps from the same data as the routes, and add JSON-LD for products, articles and FAQs. @nuxt/image serves correctly sized, modern image formats, and fonts are loaded so text doesn't jump when they arrive.",
+          "For speed, we watch for large libraries creeping into the client bundle, lazy-load components that sit below the fold, and use the Nuxt DevTools and bundle analysis on each release. Hydration warnings are treated as bugs, because they usually mean the server and browser are rendering different content, which hurts both users and crawlers.",
+        ],
+      },
+      {
+        title: "Hiring Nuxt developers through Red Hive",
+        paragraphs: [
+          "Our Nuxt developers are Vue developers who also write server routes, database queries and deployment config, so they can own a feature from the API to the page. Before anyone starts, we agree on goals for the first month and the conventions they'll follow in your codebase. You get a project lead on our side, regular demos and direct access to the developers in your Slack or Teams.",
+          "You own the code, hosting and accounts from day one. If you later bring the work in-house, we hand over architecture notes and setup docs, and we can stay on for upgrades under [maintenance and support](/services/maintenance-support).",
+        ],
+      },
+    ],
+    projects: [
+      { title: "SaaS dashboards", text: "Products like Project Management Tool, with workspaces, billing and analytics behind a login. Nuxt fits this kind of SaaS when the public site needs to rank too.", href: "/work/project-management-tool" },
+      { title: "Lead-generation web apps", text: "Quiz-style tools like SpendShift, where a fast first page and shareable results decide how many visitors finish.", href: "/work/spendshift" },
+      { title: "Headless storefronts", text: "Server-rendered product and category pages with an app-like cart, built through our e-commerce development service.", href: "/services/ecommerce-development" },
+    ],
+    engagement: [
+      { title: "Dedicated Nuxt team", text: "One or more developers work only on your product, in your sprints and tools, with a project lead on our side. Typical US market rates for a dedicated developer run roughly $8,000 to $16,000 per month depending on seniority." },
+      { title: "Fixed-scope project", text: "We agree on features, milestones and a price before we start, then deliver with a demo at each milestone. A typical [MVP](/services/mvp-development) falls in the $25,000 to $60,000 range in the US market. Final pricing depends on scope." },
+      { title: "Team augmentation", text: "Add one or two Nuxt developers to your existing team for a release, a migration or a busy quarter. They join your code review and follow your conventions. Billed monthly." },
+      { title: "Code audit or rescue", text: "A one to two week review of rendering, caching, SEO, security and bundle size, ending in a prioritised fix list. Audits typically cost $3,000 to $8,000. [Contact us](/contact) and we'll quote based on your codebase." },
+    ],
   },
   {
     slug: "angular",

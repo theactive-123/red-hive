@@ -123,8 +123,9 @@ export const technologiesB: Technology[] = [
     color: "#E1013B",
     tagline: "Python web platforms with admin and auth built in",
     seoTitle: "Django Development Services | Hire Django Developers",
+    h1: "Django development services",
     seoDescription:
-      "Django development services: secure web apps, REST APIs and SaaS platforms with Django REST Framework, Celery and PostgreSQL. Hire Django developers.",
+      "Django development services from a US team: web apps, REST APIs and SaaS platforms built on Django REST Framework, Celery and PostgreSQL. Hire Django experts.",
     intro: [
       "Django is our pick for data-heavy web apps where the ORM, migrations, login system and admin panel would otherwise take months to build. We've used it for SaaS platforms, marketplaces, internal tools and the APIs behind mobile apps.",
       "We do new builds, Django REST Framework APIs, upgrades from old Django versions and performance work on apps that have slowed down. Our default stack is Django with PostgreSQL, Celery for background jobs and Redis for caching. If you only need a small JSON API, FastAPI is usually lighter.",
@@ -150,8 +151,54 @@ export const technologiesB: Technology[] = [
       { q: "Can Django work with a React or Next.js frontend?", a: "Yes, and it's a setup we use often. Django REST Framework or a GraphQL layer serves data to a React or Next.js frontend and to mobile apps. Django owns the business logic, data and admin. We set up auth, CORS and typed API contracts so both sides can change without breaking each other." },
       { q: "We are on an old Django version. Can you upgrade it?", a: "Yes. We audit dependencies, write tests around the important flows, then step through each supported release and fix deprecations as we go. Doing it in steps keeps the risk low and avoids a long feature freeze. You also get current security patches." },
       { q: "How do you make Django apps fast?", a: "We profile the slow pages first. The usual fixes are removing N+1 queries with select_related and prefetch_related, adding missing indexes, caching expensive views in Redis and moving slow work into Celery. Static files go to a CDN. That's normally enough without a rewrite." },
+      { q: "How much do Django development services cost?", a: "It depends on scope. As a guide to typical US market pricing, a dedicated Django developer runs roughly $8,000 to $16,000 per month, a fixed-scope MVP with an API, admin and a web front end usually falls between $25,000 and $60,000, and a code audit costs $3,000 to $8,000. We send a written estimate after a discovery call, and final pricing depends on what we agree to build." },
+      { q: "Django, FastAPI or Node.js: which should we use?", a: "Django is the better fit when the product has a lot of data, roles and back-office work, because the ORM, migrations, auth and admin are included. FastAPI suits small, fast JSON APIs and machine learning services. Node.js makes sense when your team is all TypeScript or the app is mostly real-time. Plenty of products mix them, for example Django for the core platform and a FastAPI service for AI features." },
+      { q: "Is Django secure enough for healthcare or fintech apps?", a: "Django gives you a strong starting point with protections against common web attacks, a solid permissions system and well-maintained LTS releases. Compliance with HIPAA or PCI DSS also depends on hosting, access controls, logging, vendor agreements and your own processes. We build the technical side (role-based access, audit trails, encryption, secure configuration) and document it so your compliance team can review it." },
     ],
     related: ["python", "postgresql", "fastapi"],
+    deepDive: [
+      {
+        title: "What we build with Django",
+        paragraphs: [
+          "Our Django work centers on products with a lot of structured data and a lot of rules about who can do what: multi-tenant SaaS platforms, marketplaces with buyers, sellers and payouts, healthcare and fintech portals that need audit trails, and internal operations tools that replace spreadsheets. Django's ORM, migrations, auth and admin cover the plumbing, so most of the budget goes into your business logic. This work sits under our [web application development](/services/web-application-development) and [enterprise software development](/services/enterprise-software-development) services.",
+          "We also build Django REST Framework APIs that feed web front ends and mobile apps at the same time. A common setup is Django as the API and admin, a [Next.js](/technologies/nextjs) or React front end for customers, and iOS and Android apps from our [mobile app development](/services/mobile-app-development) team, all using one documented API.",
+          "Django isn't the answer to everything. For a small, high-throughput JSON service or a machine learning endpoint, [FastAPI](/technologies/fastapi) is lighter, and we'll suggest it when it fits.",
+        ],
+      },
+      {
+        title: "How we structure a Django project",
+        paragraphs: [
+          "We start every project with a custom user model, settings read from environment variables, and Django apps split by business area (accounts, billing, orders) rather than by technical layer. Business rules live in a service layer instead of being spread across views, serializers and model save methods, which keeps them testable and easy to find.",
+          "APIs are built with Django REST Framework and documented with an OpenAPI schema generated from the code. We generate a typed TypeScript client from that schema, so an endpoint change shows up as a build error before it reaches production. Background work such as emails, imports, reports and webhooks runs in Celery with Redis, and tasks are written so they can safely run twice.",
+          "Everything runs in Docker with the same setup locally, in staging and in production, on [PostgreSQL](/technologies/postgresql). Each pull request runs pytest, linting and a migration check, and migrations are reviewed like any other code because they touch live data. Our [process](/process) page covers how sprints and releases work.",
+        ],
+      },
+      {
+        title: "Performance and security specifics",
+        paragraphs: [
+          "Slow Django apps nearly always come down to the database. We profile with Django Debug Toolbar and query logging, remove N+1 queries with select_related and prefetch_related, add indexes based on real query plans, and paginate every list endpoint. Expensive views and API responses are cached in Redis, and anything that takes more than a moment moves to a Celery task with progress shown to the user.",
+          "On security, we run Django's deployment checks, force HTTPS with HSTS and secure cookies, and set permission classes on every API view, including object-level checks so a user can't load another account's record by changing an ID. DRF throttling limits brute-force attempts on login and password reset. For regulated data we add audit logging of who viewed or changed a record, encrypt sensitive fields, and keep secrets out of the codebase. We stay on supported LTS releases such as Django 4.2 and 5.2 and apply security patches as they ship.",
+        ],
+      },
+      {
+        title: "How our Django team works",
+        paragraphs: [
+          "Our Django developers are Python engineers who also work on the front end and the infrastructure, so a single developer can take a feature from the model to the API to the screen. When we take over an existing codebase, the first week goes into reading the code, running it locally, writing tests around the riskiest flows and sending you a prioritised list of issues before we change anything significant.",
+          "You own the repository and hosting accounts from day one, get demos every sprint, and receive written setup and architecture docs at handover. If you need ongoing upgrades and fixes after launch, we offer [maintenance and support](/services/maintenance-support) plans.",
+        ],
+      },
+    ],
+    projects: [
+      { title: "Healthcare records portals", text: "Record-heavy platforms with role-based access and audit trails, the kind of system SBH EHR Portal is. Django's permissions, ORM and admin suit this type of product.", href: "/work/sbh-ehr-portal" },
+      { title: "Multi-tenant SaaS", text: "Inventory, billing and reporting platforms like StockFlow Pro, where every query is scoped to a company and roles are built from granular permissions.", href: "/work/stockflow-pro" },
+      { title: "APIs for web and mobile apps", text: "One documented API serving a web dashboard and iOS and Android apps, delivered through our API integration service.", href: "/services/api-integration" },
+    ],
+    engagement: [
+      { title: "Dedicated Django team", text: "One or more Python developers work only on your product, in your sprints and tools, with a project lead on our side. Typical US market rates for a dedicated developer run roughly $8,000 to $16,000 per month depending on seniority." },
+      { title: "Fixed-scope project", text: "Features, milestones and price agreed up front, with a working demo at each milestone. A typical [MVP](/services/mvp-development) with a Django API, admin and web front end falls in the $25,000 to $60,000 range in the US market. Final pricing depends on scope." },
+      { title: "Team augmentation", text: "Add one or two Django developers to your existing team for a launch, an upgrade or a backlog that keeps growing. They work in your repo, follow your conventions and join your code review." },
+      { title: "Code audit or rescue", text: "A one to two week review of architecture, queries, security settings, dependencies and test coverage, ending in a prioritised fix list. Audits typically cost $3,000 to $8,000. [Contact us](/contact) for a quote based on your codebase." },
+    ],
   },
   {
     slug: "fastapi",

@@ -1,8 +1,11 @@
 import Link from "next/link";
 import PageHero from "@/components/sections/PageHero";
 import { VisualCards } from "@/components/sections/Blocks";
-import { posts } from "@/data/posts";
-import { postImages } from "@/data/images";
+import { posts, POST_CATEGORIES } from "@/data/posts";
+import InsightsFilter from "@/components/sections/InsightsFilter";
+import HubIntro from "@/components/sections/HubIntro";
+import { insightsCopy } from "@/data/page-copy";
+import { caseImages, postImages } from "@/data/images";
 import { pageMetadata } from "@/lib/seo";
 
 export const metadata = pageMetadata({
@@ -26,8 +29,22 @@ export default function InsightsPage() {
         title="Insights"
         text="Articles on stacks, costs and architecture, written by the people on our team who design and build these products."
       />
+      {insightsCopy && <HubIntro copy={insightsCopy} className="!pt-0" />}
       <section className="wrap pb-24">
-        <VisualCards cols={2} items={posts.map((p) => ({ href: `/insights/${p.slug}`, title: p.title, text: `${p.category} · ${p.readMinutes} min read`, illus: p.relatedService, photo: postImages[p.slug] }))} />
+        <h2 className="display-md mb-8">Latest articles</h2>
+        <InsightsFilter categories={POST_CATEGORIES} counts={Object.fromEntries(POST_CATEGORIES.map((c) => [c, posts.filter((p) => p.category === c).length]))} />
+        <VisualCards
+          cols={2}
+          className="insights-grid"
+          items={posts.map((p) => ({
+            href: `/insights/${p.slug}`,
+            title: p.title,
+            text: `${p.category} · ${p.readMinutes} min read`,
+            illus: p.relatedService,
+            photo: postImages[p.slug] ?? (p.relatedCase ? caseImages[p.relatedCase] : undefined),
+            cat: p.category,
+          }))}
+        />
       </section>
 
       <section className="theme-light bg-card py-24">

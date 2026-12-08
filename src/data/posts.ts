@@ -1,3 +1,7 @@
+import { blogBatch1 } from "./blog/batch-1";
+import { blogBatch2 } from "./blog/batch-2";
+import { blogBatch3 } from "./blog/batch-3";
+
 export type Block =
   | { type: "h2"; text: string }
   | { type: "h3"; text: string }
@@ -6,9 +10,21 @@ export type Block =
   | { type: "quote"; text: string }
   | { type: "table"; head: string[]; rows: string[][] };
 
-/** Named authors. Add real team members here (name, role, short bio, optional LinkedIn URL). */
-export type Author = { name: string; role: string; bio: string; url?: string };
-export const authors: Record<string, Author> = {};
+/** Named authors. Add real team members here (name, role, short bio, optional LinkedIn URL and photo). */
+export type Author = { name: string; role: string; bio: string; url?: string; image?: string; type?: "Person" | "Organization" };
+export const authors: Record<string, Author> = {
+  "red-hive-team": {
+    name: "Red Hive Team",
+    role: "Product, design and engineering team at Red Hive Digital",
+    bio: "Our articles are written by the designers and engineers who build web apps, mobile apps and SaaS products for our clients. We write about the questions founders and product teams ask us most: what things cost, how long they take, which stack to pick and what we would do differently next time.",
+    image: "/mark.png",
+    type: "Organization",
+  },
+};
+export const DEFAULT_AUTHOR = "red-hive-team";
+
+/** Blog categories, in the order of the filters on /insights. */
+export const POST_CATEGORIES = ["Cost guides", "Tech stack", "Industries", "Process", "Case notes"] as const;
 
 export type Post = {
   /** Key into `authors`; posts without one are credited to the company. */
@@ -27,10 +43,14 @@ export type Post = {
   relatedTech: string[];
   /** Service slug */
   relatedService: string;
+  /** Case study slug from work.ts */
+  relatedCase?: string;
+  /** ISO yyyy-mm-dd of the last substantial update */
+  updated?: string;
   body: Block[];
 };
 
-export const posts: Post[] = [
+const basePosts: Post[] = [
   {
     slug: "adding-ai-to-your-app",
     title: "A Practical Guide to Adding AI Features to Your Product",
@@ -41,7 +61,8 @@ export const posts: Post[] = [
       "Most AI features we get asked to rescue started with the model and worked backwards to a problem. Here's how we scope, build, test and run LLM features people actually keep using.",
     date: "2026-10-21",
     readMinutes: 9,
-    category: "AI",
+    category: "Tech stack",
+    relatedCase: "chat-portal-ai",
     tags: ["AI development", "LLM integration", "RAG", "AI agents", "Product strategy"],
     relatedTech: ["openai", "langchain", "python", "postgresql"],
     relatedService: "ai-development",
@@ -185,7 +206,8 @@ export const posts: Post[] = [
       "Next.js lets a small SaaS team run the marketing site, the app and the API from one codebase. Here's our setup for multi-tenancy, auth, billing and data, and the trade-offs we accept.",
     date: "2026-10-07",
     readMinutes: 8,
-    category: "Engineering",
+    category: "Tech stack",
+    relatedCase: "project-management-tool",
     tags: ["Next.js", "SaaS development", "Architecture", "Stripe", "PostgreSQL"],
     relatedTech: ["nextjs", "react", "typescript", "postgresql"],
     relatedService: "web-application-development",
@@ -307,7 +329,8 @@ export const posts: Post[] = [
       "SaaS MVP budgets vary a lot because scope varies a lot. Here are the ranges we see by complexity, what moves the number, and how to spend less without shipping less.",
     date: "2026-09-23",
     readMinutes: 8,
-    category: "Startups",
+    category: "Cost guides",
+    relatedCase: "stockflow-pro",
     tags: ["SaaS MVP", "MVP development cost", "Startups", "Budgeting", "Product strategy"],
     relatedTech: ["nextjs", "nodejs", "postgresql", "supabase"],
     relatedService: "saas-development",
@@ -419,7 +442,8 @@ export const posts: Post[] = [
       "Both frameworks can ship excellent iOS and Android apps from one codebase. Which one fits depends on your team, how custom your UI is and what else you're building. Here's how we decide.",
     date: "2026-09-09",
     readMinutes: 8,
-    category: "Mobile",
+    category: "Tech stack",
+    relatedCase: "videeo",
     tags: ["Flutter", "React Native", "Cross-platform", "Mobile app development"],
     relatedTech: ["flutter", "react-native", "swift", "kotlin"],
     relatedService: "mobile-app-development",
@@ -511,5 +535,18 @@ export const posts: Post[] = [
     ],
   },
 ];
+
+/** Today's date in US Eastern time (posts are scheduled for 9:00 AM ET). */
+function todayET(): string {
+  return new Date().toLocaleDateString("en-CA", { timeZone: "America/New_York" });
+}
+
+/** Every post, including ones scheduled for a later date, newest first. */
+export const allPosts: Post[] = [...basePosts, ...blogBatch1, ...blogBatch2, ...blogBatch3]
+  .map((p) => ({ ...p, author: p.author ?? DEFAULT_AUTHOR }))
+  .sort((a, b) => b.date.localeCompare(a.date));
+
+/** Published posts only: a post goes live on the first build on or after its date. */
+export const posts: Post[] = allPosts.filter((p) => p.date <= todayET());
 
 export const getPost = (slug: string) => posts.find((p) => p.slug === slug);

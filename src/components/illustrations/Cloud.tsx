@@ -77,7 +77,7 @@ export default function Cloud({ className = "" }: { className?: string }) {
           <tspan fill="#E1013B">$</tspan> git push origin main
         </text>
         <text className="cd-out" x="58" y="128" fontFamily={F} fontSize="12" fill="#9093A1">Enumerating objects: 14, done.</text>
-        <text className="cd-out" x="58" y="148" fontFamily={F} fontSize="12" fill="#9093A1">To github.com:acme/app.git</text>
+        <text className="cd-out" x="58" y="148" fontFamily={F} fontSize="12" fill="#9093A1">To git: main → main (example)</text>
         <text className="cd-out" x="58" y="168" fontFamily={F} fontSize="12" fill="#9093A1">   4f2a1c9..b81e0d3  main → main</text>
         <text className="cd-out" x="58" y="196" fontFamily={F} fontSize="12" fill="#FFFFFF">CI triggered: pipeline #482</text>
         <rect className="cd-out" x="58" y="208" width="8" height="14" fill="#E1013B" />

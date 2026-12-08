@@ -76,6 +76,7 @@ export const organizationLd = () => ({
   "@id": `${site.url}/#organization`,
   name: site.name,
   legalName: site.legalName,
+  alternateName: site.alternateName,
   url: site.url,
   logo: `${site.url}/logo.png`,
   email: site.email,

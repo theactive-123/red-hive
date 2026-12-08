@@ -3,6 +3,8 @@ import Breadcrumbs from "@/components/sections/Breadcrumbs";
 import ProjectCard from "@/components/sections/ProjectCard";
 import Phone from "@/components/ui/Phone";
 import Button from "@/components/ui/Button";
+import HubIntro from "@/components/sections/HubIntro";
+import { workCategoryCopy } from "@/data/page-copy";
 import { caseStudies, type CaseStudy } from "@/data/work";
 
 export const CATEGORY_PAGES = [
@@ -84,6 +86,8 @@ export default function WorkCategory({ href, title, text }: { href: string; titl
         </div>
       </section>
 
+      {workCategoryCopy[href] && <HubIntro copy={workCategoryCopy[href]} />}
+
       {mobile ? (
         list.map((c, i) => (
           <section key={c.slug} className={`${i % 2 ? "theme-light bg-card" : "theme-light"} py-24 md:py-32`}>
@@ -112,6 +116,7 @@ export default function WorkCategory({ href, title, text }: { href: string; titl
         ))
       ) : (
         <section className="wrap py-20">
+          <h2 className="sr-only">{cat.label}</h2>
           <div className="grid gap-x-10 gap-y-20 md:grid-cols-2">
             {list.map((p, i) => (
               <div key={p.slug} className={i % 2 ? "md:mt-32" : ""}>

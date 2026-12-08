@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import Breadcrumbs from "@/components/sections/Breadcrumbs";
-import { Prose, Split, TechRow } from "@/components/sections/Blocks";
+import { NumberedList, Prose, Split, TechRow } from "@/components/sections/Blocks";
 import { PhoneGallery } from "@/components/sections/WorkCategory";
 import StickyStory from "@/components/sections/StickyStory";
 import Photo from "@/components/ui/Photo";
@@ -10,6 +10,9 @@ import { caseStudies } from "@/data/work";
 import { services } from "@/data/services";
 import { industries } from "@/data/industries";
 import { pageMetadata } from "@/lib/seo";
+import imageDims from "@/data/image-dims.json";
+
+const dims: Record<string, number[]> = imageDims;
 
 export const dynamicParams = false;
 export function generateStaticParams() {
@@ -37,6 +40,7 @@ export default async function CasePage({ params }: PageProps<"/work/[slug]">) {
     ["Service", service ? <Link href={`/services/${service.slug}`} className="link-line">{service.short}</Link> : c.service],
     ["Platforms", c.platforms.join(", ")],
     ["Timeline", c.duration],
+    ["Team", c.team],
   ].filter(([, v]) => Boolean(v)) as [string, React.ReactNode][];
   const gallery = caseGallery[c.slug] ?? [];
 
@@ -67,13 +71,23 @@ export default async function CasePage({ params }: PageProps<"/work/[slug]">) {
         </div>
       </section>
 
-      <Split title="Where they started">
+      {c.goal?.length ? (
+        <Split title="The client and the goal">
+          <Prose paragraphs={c.goal} />
+        </Split>
+      ) : null}
+      <Split title="The problem" className={c.goal?.length ? "!pt-0" : ""}>
         <Prose paragraphs={c.challenge} />
       </Split>
       <Split title="What we built" className="!pt-0">
         <Prose paragraphs={c.solution} />
       </Split>
 
+      {c.users?.length ? (
+        <Split title="Who uses it" className="!pt-0">
+          <NumberedList items={c.users} />
+        </Split>
+      ) : null}
       {c.phones?.length ? (
         <section className="theme-light bg-card py-20 md:py-28">
           <div className="wrap">
@@ -95,7 +109,7 @@ export default async function CasePage({ params }: PageProps<"/work/[slug]">) {
               <figure key={g.src} data-reveal className={i === 0 ? "md:col-span-2" : ""}>
                 <div className="overflow-hidden bg-card">
                   {/* eslint-disable-next-line @next/next/no-img-element -- natural aspect ratio, already optimized WebP */}
-                  <img src={g.src} alt={g.alt} loading="lazy" className="block h-auto w-full" />
+                  <img src={g.src} alt={g.alt} width={dims[g.src]?.[0] ?? 1600} height={dims[g.src]?.[1] ?? 900} loading="lazy" decoding="async" className="block h-auto w-full" />
                 </div>
                 <figcaption className="mt-3 text-sm text-muted">{g.caption}</figcaption>
               </figure>
@@ -108,10 +122,47 @@ export default async function CasePage({ params }: PageProps<"/work/[slug]">) {
 
 
       {c.tech.length > 0 && (
-      <Split title="Under the hood">
-        <TechRow slugs={c.tech} />
-      </Split>
+        <Split title="Tech stack">
+          <TechRow slugs={c.tech} />
+        </Split>
       )}
+      {c.process?.length ? (
+        <Split title="How the project ran">
+          <NumberedList items={c.process} />
+        </Split>
+      ) : null}
+      {c.results?.length ? (
+        <section className="theme-dark py-20 md:py-28">
+          <div className="wrap">
+            <h2 data-split className="display-md mb-14">
+              Results
+            </h2>
+            <dl className="grid gap-10 sm:grid-cols-2 lg:grid-cols-4">
+              {c.results.map((r) => (
+                <div key={r.label} data-reveal className="border-t border-line pt-6">
+                  <dt className="display-md text-red">{r.value}</dt>
+                  <dd className="mt-3 text-muted">{r.label}</dd>
+                </div>
+              ))}
+            </dl>
+          </div>
+        </section>
+      ) : null}
+      {c.outcome?.length ? (
+        <Split title="Where it stands now">
+          <Prose paragraphs={c.outcome} />
+        </Split>
+      ) : null}
+      {c.quote ? (
+        <section className="wrap pb-20">
+          <figure data-reveal className="border-l-2 border-red pl-8">
+            <blockquote className="display-sm max-w-4xl">“{c.quote.text}”</blockquote>
+            <figcaption className="mt-6 text-muted">
+              <span className="font-semibold text-fg">{c.quote.name}</span>, {c.quote.role}
+            </figcaption>
+          </figure>
+        </section>
+      ) : null}
 
       <section className="wrap pb-28">
         <Link href={`/work/${next.slug}`} data-cursor="Next" className="group block border-t border-line pt-10">

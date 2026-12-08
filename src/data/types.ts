@@ -37,6 +37,14 @@ export type Technology = {
   faqs: FAQ[];
   /** Slugs of related technologies (3). */
   related: string[];
+  /** Optional H1 override (defaults to "<name> development"). */
+  h1?: string;
+  /** Optional long-form sections shown after the intro (title + paragraphs). */
+  deepDive?: { title: string; paragraphs: string[] }[];
+  /** Optional examples of work: links to case studies or services. */
+  projects?: { title: string; text: string; href: string }[];
+  /** Optional engagement models (how clients can hire us). */
+  engagement?: { title: string; text: string }[];
 };
 
 export type Service = {

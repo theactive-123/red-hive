@@ -7,6 +7,8 @@ import { industryImages } from "@/data/images";
 import Button from "@/components/ui/Button";
 import { industries } from "@/data/industries";
 import { pageMetadata } from "@/lib/seo";
+import HubIntro from "@/components/sections/HubIntro";
+import { industriesCopy } from "@/data/page-copy";
 
 export const metadata = pageMetadata({
   title: "Industries: Healthcare, Fintech, E-commerce & More",
@@ -29,7 +31,9 @@ export default function IndustriesPage() {
           Talk to us
         </Button>
       </PageHero>
+      {industriesCopy && <HubIntro copy={industriesCopy} className="!pt-0" />}
       <section className="wrap pb-28">
+        <h2 className="sr-only">Industries we work in</h2>
         <ul className="grid gap-x-8 gap-y-16 md:grid-cols-2">
           {industries.map((ind, i) => (
             <li key={ind.slug} data-reveal className={i % 2 ? "md:mt-24" : ""}>

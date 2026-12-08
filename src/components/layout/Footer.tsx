@@ -6,14 +6,18 @@ import TechIcon from "@/components/ui/TechIcon";
 import VelocityMarquee from "@/components/motion/VelocityMarquee";
 import { BackToTop, Wordmark } from "./FooterBits";
 
-const socials: { key: keyof typeof site.social; label: string; icon?: string }[] = [
+const socials: { key: keyof typeof site.social; label: string; icon?: string; short?: string }[] = [
+  { key: "linkedin", label: "LinkedIn", short: "in" },
+  { key: "clutch", label: "Clutch", short: "C" },
+  { key: "crunchbase", label: "Crunchbase", short: "cb" },
+  { key: "github", label: "GitHub", icon: "siGithub" },
   { key: "facebook", label: "Facebook", icon: "siFacebook" },
   { key: "instagram", label: "Instagram", icon: "siInstagram" },
-  { key: "linkedin", label: "LinkedIn" },
 ];
 
 export default function Footer() {
-  const tech = navTechGroups.flatMap((g) => g.items).slice(0, 10);
+  const allTech = navTechGroups.flatMap((g) => g.items);
+  const tech = allTech.slice(0, 10);
   return (
     <footer className="theme-dark relative overflow-hidden">
       {/* CTA marquee */}
@@ -53,7 +57,7 @@ export default function Footer() {
                   {s.icon ? (
                     <TechIcon icon={s.icon} name={s.label} className="h-4 w-4" color="#fff" />
                   ) : (
-                    <span className="text-sm font-bold">in</span>
+                    <span className="text-sm font-bold">{s.short}</span>
                   )}
                 </a>
               </li>
@@ -61,11 +65,24 @@ export default function Footer() {
           </ul>
         </div>
         <div className="grid grid-cols-2 gap-10 sm:grid-cols-4 md:col-span-7">
-          <Col title="Services" links={navServices.slice(0, 8).map((s) => [`/services/${s.slug}`, s.name])} />
+          <Col title="Services" links={navServices.map((s) => [`/services/${s.slug}`, s.name])} />
           <Col title="Technologies" links={[...tech.map(([s, n]) => [`/technologies/${s}`, n] as const), ["/technologies", "View all"] as const]} />
           <Col title="Industries" links={navIndustries.map(([s, n]) => [`/industries/${s}`, n])} />
           <Col title="Company" links={[...navCompany]} />
         </div>
+      </div>
+
+      <div className="wrap border-t border-line py-8">
+        <p className="mb-4 text-sm font-semibold text-white/50">Technologies we work with</p>
+        <ul className="flex flex-wrap gap-x-5 gap-y-2 text-[0.9rem]">
+          {allTech.map(([s, n]) => (
+            <li key={s}>
+              <Link href={`/technologies/${s}`} className="text-white/60 transition-colors hover:text-white">
+                {n}
+              </Link>
+            </li>
+          ))}
+        </ul>
       </div>
 
       <div className="wrap">

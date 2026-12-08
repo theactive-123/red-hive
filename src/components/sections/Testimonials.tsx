@@ -1,33 +1,20 @@
 "use client";
 
-import { useRef, useState } from "react";
+import { useState } from "react";
 import { testimonials } from "@/data/testimonials";
-import { gsap } from "@/lib/gsap";
 
+/**
+ * All quotes are rendered in the HTML (stacked in one grid cell) so search engines and
+ * screen readers get every one; the arrows only change which one is visible.
+ */
 export default function Testimonials() {
   const [i, setI] = useState(0);
-  const quote = useRef<HTMLDivElement>(null);
-
-  const go = (d: number) => {
-    const next = (i + d + testimonials.length) % testimonials.length;
-    if (!quote.current) return setI(next);
-    gsap.to(quote.current, {
-      opacity: 0,
-      y: -16,
-      duration: 0.35,
-      ease: "power2.in",
-      onComplete: () => {
-        setI(next);
-        gsap.fromTo(quote.current, { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.7, ease: "expo.out" });
-      },
-    });
-  };
-  const t = testimonials[i];
+  const go = (d: number) => setI((i + d + testimonials.length) % testimonials.length);
 
   return (
     <div className="grid gap-10 md:grid-cols-12">
       <div className="flex items-start justify-between md:col-span-3 md:flex-col md:justify-between">
-        <p className="display-sm">What clients say</p>
+        <h2 className="display-sm">What clients say</h2>
         <div className="flex items-center gap-3">
           <button type="button" onClick={() => go(-1)} aria-label="Previous testimonial" className="grid h-12 w-12 place-items-center rounded-full border border-line transition-colors hover:bg-fg hover:text-bg">
             ←
@@ -35,28 +22,36 @@ export default function Testimonials() {
           <button type="button" onClick={() => go(1)} aria-label="Next testimonial" className="grid h-12 w-12 place-items-center rounded-full border border-line transition-colors hover:bg-fg hover:text-bg">
             →
           </button>
-          <span className="ml-2 text-sm tabular-nums text-muted">
+          <span className="ml-2 text-sm tabular-nums text-muted" aria-live="polite">
             {String(i + 1).padStart(2, "0")} / {String(testimonials.length).padStart(2, "0")}
           </span>
         </div>
       </div>
-      <figure ref={quote} className="md:col-span-9" aria-live="polite">
-        <blockquote className="font-display text-[clamp(1.4rem,2.3vw,2.1rem)] font-semibold leading-[1.15] tracking-[-0.02em]">
-          “{t.quote}”
-        </blockquote>
-        <figcaption className="mt-10 flex items-center gap-4">
-          <span className="cut grid h-12 w-12 place-items-center bg-red text-sm font-semibold text-white [--cut:10px]">
-            {t.name
-              .split(" ")
-              .map((n) => n[0])
-              .join("")}
-          </span>
-          <span>
-            <span className="block font-medium">{t.name}</span>
-            <span className="block text-sm text-muted">{t.role}</span>
-          </span>
-        </figcaption>
-      </figure>
+      <div className="grid md:col-span-9">
+        {testimonials.map((t, n) => (
+          <figure
+            key={t.name}
+            className={`[grid-area:1/1] transition-[opacity,transform,visibility] duration-500 ease-out ${n === i ? "visible translate-y-0 opacity-100" : "invisible translate-y-3 opacity-0"}`}
+          >
+            <blockquote className="font-display text-[clamp(1.4rem,2.3vw,2.1rem)] font-semibold leading-[1.15] tracking-[-0.02em]">“{t.quote}”</blockquote>
+            <figcaption className="mt-10 flex items-center gap-4">
+              <span aria-hidden className="cut grid h-12 w-12 place-items-center bg-red text-sm font-semibold text-white [--cut:10px]">
+                {t.name
+                  .split(" ")
+                  .map((w) => w[0])
+                  .join("")}
+              </span>
+              <span>
+                <span className="block font-medium">{t.name}</span>
+                <span className="block text-sm text-muted">
+                  {t.role}
+                  {t.company ? <>, {t.url ? <a href={t.url} target="_blank" rel="noopener noreferrer" className="underline underline-offset-4">{t.company}</a> : t.company}</> : null}
+                </span>
+              </span>
+            </figcaption>
+          </figure>
+        ))}
+      </div>
     </div>
   );
 }

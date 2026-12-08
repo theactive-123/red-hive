@@ -8,6 +8,10 @@ import { authors, posts, type Block } from "@/data/posts";
 import { getTechs } from "@/data/technologies";
 import { services } from "@/data/services";
 import { pageMetadata } from "@/lib/seo";
+import RichText from "@/components/ui/RichText";
+import { caseStudies } from "@/data/work";
+import { caseImages } from "@/data/images";
+import Image from "next/image";
 import { site } from "@/data/site";
 
 export const dynamicParams = false;
@@ -20,7 +24,7 @@ export async function generateMetadata({ params }: PageProps<"/insights/[slug]">
   const p = posts.find((x) => x.slug === slug);
   if (!p) return {};
   const base = pageMetadata({ title: p.seoTitle, description: p.seoDescription, path: `/insights/${p.slug}`, keywords: p.tags });
-  return { ...base, openGraph: { ...base.openGraph, type: "article", publishedTime: p.date } };
+  return { ...base, openGraph: { ...base.openGraph, type: "article", publishedTime: p.date, modifiedTime: p.updated ?? p.date } };
 }
 
 const authorOf = (k?: string) => (k ? authors[k] : undefined);
@@ -33,12 +37,18 @@ function renderBlock(b: Block, i: number) {
     case "h3":
       return <h3 key={i}>{b.text}</h3>;
     case "p":
-      return <p key={i}>{b.text}</p>;
+      return (
+        <p key={i}>
+          <RichText text={b.text} />
+        </p>
+      );
     case "ul":
       return (
         <ul key={i}>
           {b.items.map((it) => (
-            <li key={it}>{it}</li>
+            <li key={it}>
+              <RichText text={it} />
+            </li>
           ))}
         </ul>
       );
@@ -63,7 +73,9 @@ function renderBlock(b: Block, i: number) {
               {b.rows.map((r, ri) => (
                 <tr key={ri}>
                   {r.map((c, ci) => (
-                    <td key={ci}>{c}</td>
+                    <td key={ci}>
+                      <RichText text={c} />
+                    </td>
                   ))}
                 </tr>
               ))}
@@ -80,6 +92,8 @@ export default async function PostPage({ params }: PageProps<"/insights/[slug]">
   if (!p) notFound();
   const techs = getTechs(p.relatedTech);
   const service = services.find((s) => s.slug === p.relatedService);
+  const related = caseStudies.find((c) => c.slug === p.relatedCase);
+  const author = authorOf(p.author);
 
   return (
     <>
@@ -90,12 +104,13 @@ export default async function PostPage({ params }: PageProps<"/insights/[slug]">
           headline: p.title,
           description: p.seoDescription,
           datePublished: p.date,
-          dateModified: p.date,
+          dateModified: p.updated ?? p.date,
           mainEntityOfPage: `${site.url}/insights/${p.slug}`,
           image: `${site.url}/og.png`,
-          author: authorOf(p.author)
-            ? { "@type": "Person", name: authorOf(p.author)!.name, jobTitle: authorOf(p.author)!.role, ...(authorOf(p.author)!.url ? { url: authorOf(p.author)!.url } : {}) }
-            : { "@type": "Organization", name: site.name, url: site.url },
+          author:
+            author && author.type !== "Organization"
+              ? { "@type": "Person", name: author.name, jobTitle: author.role, description: author.bio, ...(author.url ? { url: author.url } : {}), ...(author.image ? { image: `${site.url}${author.image}` } : {}) }
+              : { "@type": "Organization", name: author?.name ?? `${site.name} team`, url: `${site.url}/about`, description: author?.bio, logo: `${site.url}/logo.png` },
           publisher: { "@type": "Organization", name: site.name, logo: { "@type": "ImageObject", url: `${site.url}/logo.png` } },
           keywords: p.tags.join(", "),
         }}
@@ -113,8 +128,8 @@ export default async function PostPage({ params }: PageProps<"/insights/[slug]">
             {p.excerpt}
           </p>
           <p data-reveal className="mt-6 text-sm text-muted">
-            By <span className="font-semibold text-fg">{authorOf(p.author)?.name ?? `the ${site.name} team`}</span>
-            {authorOf(p.author) && <> · {authorOf(p.author)!.role}</>}
+            By <span className="font-semibold text-fg">{author?.name ?? `the ${site.name} team`}</span>
+            {p.updated && <> · Updated {fmt(p.updated)}</>}
           </p>
         </header>
         <div className="wrap mt-16 grid gap-14 border-t border-line pt-14 pb-24 md:grid-cols-12">
@@ -143,7 +158,36 @@ export default async function PostPage({ params }: PageProps<"/insights/[slug]">
               </div>
             )}
           </aside>
-          <div className="prose-rh order-1 md:order-2 md:col-span-8 md:col-start-5">{p.body.map(renderBlock)}</div>
+          <div className="order-1 md:order-2 md:col-span-8 md:col-start-5">
+            <div className="prose-rh">{p.body.map(renderBlock)}</div>
+            {related && (
+              <Link href={`/work/${related.slug}`} className="group mt-14 grid gap-6 border-t border-line pt-10 sm:grid-cols-[200px_1fr] sm:items-center">
+                {caseImages[related.slug] && (
+                  <Image src={caseImages[related.slug].src} alt={caseImages[related.slug].alt} width={400} height={333} className="aspect-[6/5] w-full object-cover" />
+                )}
+                <span>
+                  <span className="tag">Related case study</span>
+                  <span className="mt-2 block text-2xl font-bold transition-colors group-hover:text-red">{related.name}</span>
+                  <span className="mt-2 block text-muted">{related.summary}</span>
+                </span>
+              </Link>
+            )}
+            {author && (
+              <div className="mt-14 flex gap-5 bg-card p-6 md:p-8">
+                {author.image && <Image src={author.image} alt={author.name} width={64} height={64} className="h-14 w-14 shrink-0" />}
+                <div>
+                  <p className="font-bold">{author.name}</p>
+                  <p className="text-sm text-muted">{author.role}</p>
+                  <p className="mt-3 leading-relaxed text-muted">{author.bio}</p>
+                  {author.url && (
+                    <a href={author.url} target="_blank" rel="noopener noreferrer" className="link-line mt-3 inline-block text-sm font-semibold">
+                      LinkedIn
+                    </a>
+                  )}
+                </div>
+              </div>
+            )}
+          </div>
         </div>
       </article>
       <section className="wrap pb-24">

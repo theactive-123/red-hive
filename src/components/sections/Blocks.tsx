@@ -101,11 +101,11 @@ export function LinkRows({ items }: { items: { href: string; title: string; text
 }
 
 /** Card with an animated illustration on top. */
-export function VisualCards({ items, cols = 3 }: { items: { href: string; title: string; text: string; illus: string; photo?: { src: string; alt: string } }[]; cols?: 2 | 3 }) {
+export function VisualCards({ items, cols = 3, className = "" }: { items: { href: string; title: string; text: string; illus: string; photo?: { src: string; alt: string }; cat?: string }[]; cols?: 2 | 3; className?: string }) {
   return (
-    <ul className={`grid gap-6 sm:grid-cols-2 ${cols === 3 ? "lg:grid-cols-3" : ""}`}>
+    <ul className={`grid gap-6 sm:grid-cols-2 ${cols === 3 ? "lg:grid-cols-3" : ""} ${className}`}>
       {items.map((it) => (
-        <li key={it.href} data-reveal>
+        <li key={it.href} data-reveal data-cat={it.cat}>
           <Link href={it.href} data-cursor="Open" className="group block h-full">
             {it.photo ? (
               <Photo src={it.photo.src} alt={it.photo.alt} className="cut-tl aspect-[6/5] [--cut:32px]" hoverZoom drift={false} />

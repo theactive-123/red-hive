@@ -1,5 +1,8 @@
-// From the current redhivedigital.com site. Swap in newer client quotes as they come in.
-export const testimonials = [
+// From the previous redhivedigital.com site. Only publish real quotes, with the client's permission.
+// Add `company` (and `url`: company site or Clutch review) once each client confirms how to be credited.
+export type Testimonial = { name: string; role: string; quote: string; company?: string; url?: string };
+
+export const testimonials: Testimonial[] = [
   {
     name: "Jessica Turner",
     role: "Client",
