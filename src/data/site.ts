@@ -11,7 +11,7 @@ export const site = {
   tagline: "Custom web apps, mobile apps and SaaS products.",
   description:
     "Red Hive Digital is a custom software development company building web applications, iOS & Android apps and SaaS products with React, Next.js, Flutter, React Native, Node.js and the cloud.",
-  email: "hello@redhivedigital.com",
+  email: "info@redhivedigital.com",
   phones: [
     { label: "Sales", display: "(713) 581-8459", href: "tel:+17135818459" },
     { label: "Support", display: "(713) 837-7684", href: "tel:+17138377684" },
