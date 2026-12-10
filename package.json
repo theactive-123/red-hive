@@ -7,7 +7,8 @@
     "build": "next build --webpack",
     "start": "next start",
     "lint": "eslint",
-    "icons": "node scripts/build-tech-icons.mjs"
+    "icons": "node scripts/build-tech-icons.mjs",
+    "covers": "node scripts/build-blog-covers.mjs"
   },
   "dependencies": {
     "@next/swc-wasm-nodejs": "16.4.5",

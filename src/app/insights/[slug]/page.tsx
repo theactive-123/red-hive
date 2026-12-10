@@ -10,7 +10,7 @@ import { services } from "@/data/services";
 import { pageMetadata } from "@/lib/seo";
 import RichText from "@/components/ui/RichText";
 import { caseStudies } from "@/data/work";
-import { caseImages } from "@/data/images";
+import { blogCovers, caseImages } from "@/data/images";
 import Image from "next/image";
 import { site } from "@/data/site";
 
@@ -24,7 +24,13 @@ export async function generateMetadata({ params }: PageProps<"/insights/[slug]">
   const p = posts.find((x) => x.slug === slug);
   if (!p) return {};
   const base = pageMetadata({ title: p.seoTitle, description: p.seoDescription, path: `/insights/${p.slug}`, keywords: p.tags });
-  return { ...base, openGraph: { ...base.openGraph, type: "article", publishedTime: p.date, modifiedTime: p.updated ?? p.date } };
+  const cover = blogCovers[p.slug];
+  const images = cover ? [{ url: cover.og, width: 1200, height: 630, alt: p.title }] : base.openGraph?.images;
+  return {
+    ...base,
+    openGraph: { ...base.openGraph, type: "article", publishedTime: p.date, modifiedTime: p.updated ?? p.date, images },
+    ...(cover ? { twitter: { ...base.twitter, images: [cover.og] } } : {}),
+  };
 }
 
 const authorOf = (k?: string) => (k ? authors[k] : undefined);
@@ -106,7 +112,7 @@ export default async function PostPage({ params }: PageProps<"/insights/[slug]">
           datePublished: p.date,
           dateModified: p.updated ?? p.date,
           mainEntityOfPage: `${site.url}/insights/${p.slug}`,
-          image: `${site.url}/og.png`,
+          image: blogCovers[p.slug] ? [`${site.url}${blogCovers[p.slug]!.wide.src}`, `${site.url}${blogCovers[p.slug]!.card.src}`, `${site.url}${blogCovers[p.slug]!.og}`] : `${site.url}/og.png`,
           author:
             author && author.type !== "Organization"
               ? { "@type": "Person", name: author.name, jobTitle: author.role, description: author.bio, ...(author.url ? { url: author.url } : {}), ...(author.image ? { image: `${site.url}${author.image}` } : {}) }
@@ -132,6 +138,19 @@ export default async function PostPage({ params }: PageProps<"/insights/[slug]">
             {p.updated && <> · Updated {fmt(p.updated)}</>}
           </p>
         </header>
+        {blogCovers[p.slug] && (
+          <div className="wrap mt-14">
+            <Image
+              src={blogCovers[p.slug]!.wide.src}
+              alt={blogCovers[p.slug]!.wide.alt}
+              width={2000}
+              height={1000}
+              priority
+              sizes="(min-width: 1440px) 1340px, 94vw"
+              className="cut-tl aspect-[2/1] w-full object-cover [--cut:40px]"
+            />
+          </div>
+        )}
         <div className="wrap mt-16 grid gap-14 border-t border-line pt-14 pb-24 md:grid-cols-12">
           <aside className="order-2 space-y-10 md:order-1 md:col-span-3 md:sticky md:top-28 md:self-start">
             {service && (

@@ -5,7 +5,7 @@ import { posts, POST_CATEGORIES } from "@/data/posts";
 import InsightsFilter from "@/components/sections/InsightsFilter";
 import HubIntro from "@/components/sections/HubIntro";
 import { insightsCopy } from "@/data/page-copy";
-import { caseImages, postImages } from "@/data/images";
+import { blogCovers, caseImages, postImages } from "@/data/images";
 import { pageMetadata } from "@/lib/seo";
 
 export const metadata = pageMetadata({
@@ -41,7 +41,7 @@ export default function InsightsPage() {
             title: p.title,
             text: `${p.category} · ${p.readMinutes} min read`,
             illus: p.relatedService,
-            photo: postImages[p.slug] ?? (p.relatedCase ? caseImages[p.relatedCase] : undefined),
+            photo: blogCovers[p.slug]?.card ?? postImages[p.slug] ?? (p.relatedCase ? caseImages[p.relatedCase] : undefined),
             cat: p.category,
           }))}
         />

@@ -2,6 +2,8 @@
 // public/images/work/<slug>-cover.webp (6:5), <slug>-hero.webp (2:1), <slug>-screen-N.webp (gallery).
 import { caseStudies } from "./work";
 
+import blogCoverList from "./blog/covers.json";
+
 type Img = { src: string; alt: string };
 const w = (name: string, alt: string): Img => ({ src: `/images/work/${name}.webp`, alt });
 
@@ -58,3 +60,12 @@ export const postImages: Partial<Record<string, Img>> = {
   "saas-mvp-cost": covers.pmTool,
   "flutter-vs-react-native": covers.videeo,
 };
+
+/** Designed cover art for blog posts (built by `npm run covers`). */
+export type BlogCover = { card: Img; wide: Img; og: string };
+export const blogCovers: Partial<Record<string, BlogCover>> = Object.fromEntries(
+  Object.entries(blogCoverList as Record<string, { alt: string }>).map(([slug, { alt }]) => [
+    slug,
+    { card: { src: `/images/blog/${slug}.webp`, alt }, wide: { src: `/images/blog/${slug}-wide.webp`, alt }, og: `/images/blog/og/${slug}.jpg` },
+  ]),
+);

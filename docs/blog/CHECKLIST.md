@@ -29,3 +29,4 @@ Every post must pass this before it is scheduled or published. The scheduled pub
 ## Before pushing
 - [ ] `npx tsc --noEmit`, `npm run lint` and `npm run build` pass.
 - [ ] After deploy: the post loads at /insights/<slug>, appears on /insights and in /sitemap.xml.
+- [ ] Has its own designed cover (`public/images/blog/<slug>.webp`, `-wide.webp` and `og/<slug>.jpg`), checked by eye: no overlapping or cut-off text, numbers match the post.

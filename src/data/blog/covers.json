@@ -1,0 +1,86 @@
+{
+  "app-development-cost-2027": {
+    "alt": "How Much Does It Cost to Build an App in 2027? (US Price Guide): cover illustration"
+  },
+  "mvp-timeline-12-weeks": {
+    "alt": "MVP Timeline: From Idea to App Store in 12 Weeks: cover illustration"
+  },
+  "native-vs-cross-platform-app-development": {
+    "alt": "Native vs Cross-Platform App Development: Costs and Trade-offs: cover illustration"
+  },
+  "logistics-app-development": {
+    "alt": "Logistics App Development: Features, Integrations and Costs: cover illustration"
+  },
+  "hipaa-compliant-app-development": {
+    "alt": "HIPAA-Compliant App Development: A Plain-English Guide: cover illustration"
+  },
+  "offshore-vs-onshore-development": {
+    "alt": "Offshore vs Onshore Development: An Honest Comparison: cover illustration"
+  },
+  "django-vs-nodejs-saas-backend": {
+    "alt": "Django vs Node.js for SaaS Backends: cover illustration"
+  },
+  "hiring-nuxt-developers": {
+    "alt": "Hiring Nuxt Developers: What to Look For and What It Costs: cover illustration"
+  },
+  "nextjs-vs-react": {
+    "alt": "Next.js vs React: When to Use Which: cover illustration"
+  },
+  "saas-pricing-models": {
+    "alt": "SaaS Pricing Models: How to Price Your First Software Product: cover illustration"
+  },
+  "fintech-app-development": {
+    "alt": "Fintech App Development: Compliance, Features and Costs: cover illustration"
+  },
+  "web-app-vs-mobile-app": {
+    "alt": "Web App vs Mobile App: Which Should You Build First?: cover illustration"
+  },
+  "software-requirements-document-template": {
+    "alt": "How to Write a Software Requirements Document (With Template): cover illustration"
+  },
+  "fixed-price-vs-time-and-materials": {
+    "alt": "Fixed Price vs Time and Materials Contracts: cover illustration"
+  },
+  "how-to-choose-a-software-development-company": {
+    "alt": "How to Choose a Software Development Company: 12 Questions: cover illustration"
+  },
+  "telehealth-app-development": {
+    "alt": "Building a HIPAA-Ready Telehealth App: cover illustration"
+  },
+  "app-maintenance-cost": {
+    "alt": "App Maintenance Costs After Launch: cover illustration"
+  },
+  "ai-features-startup-budget": {
+    "alt": "AI Features in Apps: What Is Realistic on a Startup Budget: cover illustration"
+  },
+  "government-software-contracts-small-firms": {
+    "alt": "Government Software Contracts for Small Firms: How They Work: cover illustration"
+  },
+  "inventory-management-software-build-vs-buy": {
+    "alt": "Inventory Management Software: Build vs Buy: cover illustration"
+  },
+  "progressive-web-apps-pros-cons-costs": {
+    "alt": "Progressive Web Apps: Pros, Cons and Costs: cover illustration"
+  },
+  "wordpress-vs-headless-cms": {
+    "alt": "WordPress vs Headless CMS for Business Sites: cover illustration"
+  },
+  "software-project-estimates": {
+    "alt": "Software Project Estimates: Why Quotes Differ So Much: cover illustration"
+  },
+  "app-launch-checklist": {
+    "alt": "App Launch Checklist: The Last 30 Days: cover illustration"
+  },
+  "adding-ai-to-your-app": {
+    "alt": "A Practical Guide to Adding AI Features to Your Product: cover illustration"
+  },
+  "nextjs-for-saas": {
+    "alt": "Why We Build SaaS Products on Next.js: cover illustration"
+  },
+  "saas-mvp-cost": {
+    "alt": "How Much Does It Cost to Build a SaaS MVP?: cover illustration"
+  },
+  "flutter-vs-react-native": {
+    "alt": "Flutter vs React Native in 2026: Which Should You Choose?: cover illustration"
+  }
+}
