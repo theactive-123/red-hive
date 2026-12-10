@@ -19,7 +19,7 @@ Topic 3 and topic 10 from the original list (React Native vs Flutter, How Much D
 
 | # | Publish date | Title | Target search | Links to | Slug | File | Status |
 |---|---|---|---|---|---|---|---|
-| 1 | 2026-12-10 (Thu) | How Much Does It Cost to Build an App in 2027? (US Price Guide) | app development cost | /services/mobile-app-development | `app-development-cost-2027` | batch-1.ts | written |
+| 1 | 2026-12-10 (Thu) | How Much Does It Cost to Build an App in 2027? (US Price Guide) | app development cost | /services/mobile-app-development | `app-development-cost-2027` | batch-1.ts | published |
 | 2 | 2026-12-15 (Tue) | MVP Timeline: From Idea to App Store in 12 Weeks | how long to build an mvp | /services/mvp-development | `mvp-timeline-12-weeks` | batch-1.ts | written |
 | 3 | 2026-12-17 (Thu) | Native vs Cross-Platform App Development: Costs and Trade-offs | native vs cross platform app development | /services/mobile-app-development | `native-vs-cross-platform-app-development` | batch-1.ts | written |
 | 4 | 2026-12-22 (Tue) | Logistics App Development: Features, Integrations and Costs | logistics app development | /work/stockflow-pro | `logistics-app-development` | batch-1.ts | written |

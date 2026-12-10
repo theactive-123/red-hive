@@ -21,7 +21,7 @@ export const blogBatch1: Post[] = [
     body: [
       {
         type: "p",
-        text: "A focused app with one platform, its core flows and a simple admin typically costs $10,000 to $25,000 with our team and takes 6 to 10 weeks. A mid-size product, meaning iOS and Android (or web plus mobile), several integrations and a proper admin panel, usually runs $25,000 to $60,000 over 3 to 5 months. Complex platforms with multi-tenant SaaS, compliance work, real-time features or many integrations start around $60,000 and can pass $150,000.",
+        text: "App development cost depends mostly on scope. A focused app with one platform, its core flows and a simple admin typically costs $10,000 to $25,000 with our team and takes 6 to 10 weeks. A mid-size product, meaning iOS and Android (or web plus mobile), several integrations and a proper admin panel, usually runs $25,000 to $60,000 over 3 to 5 months. Complex platforms with multi-tenant SaaS, compliance work, real-time features or many integrations start around $60,000 and can pass $150,000.",
       },
       {
         type: "p",
@@ -50,7 +50,7 @@ export const blogBatch1: Post[] = [
       },
       {
         type: "p",
-        text: "Our [Videeo case study](/work/videeo) is a good illustration. The product was an Android app for viewers, a web portal where creators upload titles and track earnings, and an admin panel for moderation, coupons and payments. Three surfaces, three sets of users, one back end. Budgets go wrong when only the first of those gets counted.",
+        text: "Our [Videeo case study](/work/videeo) is a good illustration. The product was an Android app for viewers, a web portal where creators upload titles and track earnings, and an admin panel for moderation, coupons and payments. Three surfaces, four kinds of users, one back end. Budgets go wrong when only the first of those gets counted.",
       },
       { type: "h3", text: "Integrations" },
       {
@@ -75,7 +75,7 @@ export const blogBatch1: Post[] = [
       { type: "h2", text: "Costs that come after launch" },
       {
         type: "p",
-        text: "The build is the biggest cheque, but it isn't the last one. Plan for these from day one:",
+        text: "The build is the biggest check, but it isn't the last one. Plan for these from day one:",
       },
       {
         type: "ul",
