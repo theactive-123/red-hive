@@ -189,13 +189,13 @@ export const blogBatch1: Post[] = [
     body: [
       {
         type: "p",
-        text: "A focused MVP takes 8 to 12 weeks to build with an experienced team. That covers one platform (or one cross-platform codebase), the core workflow, sign-up, payments if you need them and a simple admin. Add a second product surface, heavy integrations or compliance work and you are looking at 3 to 6 months instead.",
+        text: "How long to build an MVP depends mostly on scope. A focused MVP takes 8 to 12 weeks with an experienced team. That covers one platform (or one cross-platform codebase), the core workflow, sign-up, payments if you need them and a simple admin. Add a second product surface, heavy integrations or compliance work and you are looking at 3 to 6 months instead.",
       },
       {
         type: "p",
         text: "Twelve weeks is realistic, not padded, so it only holds if the scope stays fixed and someone on your side can make decisions within a day or two. Below is how those weeks usually break down, what eats into them, and the app store steps you should start on long before launch week.",
       },
-      { type: "h2", text: "What fits into 12 weeks" },
+      { type: "h2", text: "How long to build an MVP, and what fits into 12 weeks" },
       {
         type: "p",
         text: "An MVP exists to test whether people will use and pay for the core idea. Everything that doesn't serve that test waits. In practice a 12-week MVP usually includes:",
@@ -288,8 +288,8 @@ export const blogBatch1: Post[] = [
         ],
       },
       {
-        type: "quote",
-        text: "The fastest MVPs we see are the ones where the founder is willing to launch something slightly embarrassing and learn from real users.",
+        type: "p",
+        text: "The fastest MVPs tend to come from founders who are willing to launch something slightly rough and learn from real users.",
       },
       { type: "h3", text: "What we need from you" },
       {
