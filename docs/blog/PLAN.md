@@ -21,7 +21,7 @@ Topic 3 and topic 10 from the original list (React Native vs Flutter, How Much D
 |---|---|---|---|---|---|---|---|
 | 1 | 2026-12-10 (Thu) | How Much Does It Cost to Build an App in 2027? (US Price Guide) | app development cost | /services/mobile-app-development | `app-development-cost-2027` | batch-1.ts | published |
 | 2 | 2026-12-15 (Tue) | MVP Timeline: From Idea to App Store in 12 Weeks | how long to build an mvp | /services/mvp-development | `mvp-timeline-12-weeks` | batch-1.ts | published |
-| 3 | 2026-12-17 (Thu) | Native vs Cross-Platform App Development: Costs and Trade-offs | native vs cross platform app development | /services/mobile-app-development | `native-vs-cross-platform-app-development` | batch-1.ts | written |
+| 3 | 2026-12-17 (Thu) | Native vs Cross-Platform App Development: Costs and Trade-offs | native vs cross platform app development | /services/mobile-app-development | `native-vs-cross-platform-app-development` | batch-1.ts | published |
 | 4 | 2026-12-22 (Tue) | Logistics App Development: Features, Integrations and Costs | logistics app development | /work/stockflow-pro | `logistics-app-development` | batch-1.ts | written |
 | 5 | 2026-12-24 (Thu) | HIPAA-Compliant App Development: A Plain-English Guide | hipaa compliant app development | /work/sbh-ehr-portal | `hipaa-compliant-app-development` | batch-1.ts | written |
 | 6 | 2026-12-29 (Tue) | Offshore vs Onshore Development: An Honest Comparison | offshore software development | /process | `offshore-vs-onshore-development` | batch-1.ts | written |

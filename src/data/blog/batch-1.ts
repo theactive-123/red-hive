@@ -358,13 +358,13 @@ export const blogBatch1: Post[] = [
     body: [
       {
         type: "p",
-        text: "If you need an app on both iOS and Android and it is mostly forms, lists, feeds, payments and messaging, cross-platform development with Flutter or React Native is usually the better buy. You get one codebase, one team and a lower build cost. Native development in Swift and Kotlin earns its higher price when the app depends heavily on device hardware, platform-specific features or demanding graphics.",
+        text: "Native vs cross-platform app development comes down to what your app needs from the phone. If you need an app on both iOS and Android and it is mostly forms, lists, feeds, payments and messaging, cross-platform development with Flutter or React Native is usually the better buy. You get one codebase, one team and a lower build cost. Native development in Swift and Kotlin earns its higher price when the app depends heavily on device hardware, platform-specific features or demanding graphics.",
       },
       {
         type: "p",
         text: "That is the short version. The rest of this post covers where the costs differ, where the performance gap still matters, and the questions we ask before recommending one approach over the other.",
       },
-      { type: "h2", text: "The options in 2027" },
+      { type: "h2", text: "Native vs cross-platform app development: the options in 2027" },
       {
         type: "table",
         head: ["Approach", "Languages", "Codebases", "Best for", "Watch for"],

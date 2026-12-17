@@ -69,7 +69,7 @@ export const covers = {
   "native-vs-cross-platform-app-development": {
     theme: "dark",
     kicker: "Tech stack",
-    hook: "Native or <em>cross&#8209;platform?</em>",
+    hook: "Native or<br><em>cross-platform?</em>",
     sub: "Cost, speed and where performance still matters.",
     tilt: flatTilt,
     els: [
