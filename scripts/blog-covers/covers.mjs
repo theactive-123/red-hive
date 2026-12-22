@@ -83,15 +83,15 @@ export const covers = {
   },
 
   "logistics-app-development": {
-    theme: "dark",
+    theme: "light",
     kicker: "Industries · Logistics",
     hook: "Every shipment, <em>tracked</em>",
     sub: "Features, integrations and real costs.",
     els: [
-      w.browser({ src: shot("stockflow-pro", 1), url: "stockflow.pro/dispatch", style: at(220, 20, 760, -60) }),
+      w.browser({ src: shot("stockflow-pro", 1), url: "stockflow.pro", style: at(220, 20, 760, -60) }),
       w.routeMap({ style: at(0, 330, 430, 170) }),
       w.chip("ERP + carrier APIs synced", at(560, 630, 0, 220)),
-      w.chip("Live driver tracking", at(700, 470, 0, 260), true),
+      w.chip("Stock across warehouses", at(700, 470, 0, 260), true),
     ],
   },
 

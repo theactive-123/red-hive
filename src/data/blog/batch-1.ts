@@ -506,7 +506,7 @@ export const blogBatch1: Post[] = [
     title: "Logistics App Development: Features, Integrations and Costs",
     seoTitle: "Logistics App Development: Features, Integrations, Costs",
     seoDescription:
-      "Logistics app development guide: driver, dispatch and warehouse features, the integrations that shape scope, typical US costs and what to build first.",
+      "Logistics app development guide: driver, dispatch and warehouse features, the integrations that shape scope, typical costs and what to build first.",
     excerpt:
       "Logistics software is usually several apps sharing one back end: a driver app, a dispatch dashboard, warehouse tools and a customer tracking view. Here is what each needs, which integrations drive scope and what it typically costs.",
     date: "2026-12-22",
@@ -526,7 +526,7 @@ export const blogBatch1: Post[] = [
         type: "p",
         text: "With our team, a focused first version for one workflow, such as last-mile proof of delivery with a driver app, typically costs $20,000 to $60,000 depending on integrations. A full product with dispatch, several integrations and a multi-tenant setup that serves many shippers or 3PL clients runs $60,000 to $150,000 or more. Those are planning ranges; a real estimate depends on your scope.",
       },
-      { type: "h2", text: "Types of logistics software" },
+      { type: "h2", text: "Logistics app development: types of software" },
       {
         type: "ul",
         items: [
