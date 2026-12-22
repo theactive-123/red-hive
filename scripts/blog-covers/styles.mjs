@@ -118,6 +118,7 @@ body{font-family:General,sans-serif;-webkit-font-smoothing:antialiased;color:var
 .pop{position:absolute;top:-13px;left:50%;transform:translateX(-50%);white-space:nowrap;padding:7px 12px;border-radius:99px;background:#fff;color:#c4002f;font:700 11px/1 General;letter-spacing:.08em;text-transform:uppercase}
 .chart svg{width:100%;height:120px;display:block;margin-top:8px;overflow:visible}.chart-v{font:800 36px/1 Cabinet;letter-spacing:-.02em}.chart-v span{font:600 15px General;color:#3ddc84;margin-left:6px}
 .map svg{width:100%;display:block;border-radius:12px;background:rgba(0,0,0,.25)}.map-foot{display:flex;justify-content:space-between;align-items:center;margin-top:14px;font:500 15px/1 General}
+.t-light .map svg{background:linear-gradient(160deg,#eef0f5,#e2e5ee)}.t-light .map svg path[stroke="rgba(255,255,255,.18)"]{stroke:rgba(0,2,10,.10)}.t-light .map svg circle[fill="#fff"]{fill:#00020a}.t-light .map svg circle[stroke="#fff"]{stroke:#00020a}
 .pill-live{padding:7px 11px;border-radius:99px;background:#f40040;color:#fff;font:700 12px/1 General}
 .clocks{display:flex;gap:18px}.clock{flex:1;padding:18px;border-radius:20px;background:linear-gradient(160deg,rgba(40,42,58,.85),rgba(16,17,28,.8));border:1px solid var(--gline);text-align:center;color:#fff}
 .clock.hot{background:linear-gradient(160deg,#ff2a5c,#a8001f)}.clock svg{width:100%}.clock p{margin-top:10px;font:600 13px/1 General;letter-spacing:.12em;text-transform:uppercase;opacity:.7}.clock b{display:block;margin-top:6px;font:800 26px/1 Cabinet}

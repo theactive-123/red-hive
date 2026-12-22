@@ -129,7 +129,7 @@ export function chart({ title, value, delta, pts, style = "" }) {
 export function routeMap({ style = "" }) {
   return `<div class="card glass map" style="${style}">
     <svg viewBox="0 0 320 200">
-      <defs><pattern id="mg" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="rgba(255,255,255,.07)" stroke-width="1"/></pattern></defs>
+      <defs><pattern id="mg" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="rgba(128,128,140,.18)" stroke-width="1"/></pattern></defs>
       <rect width="320" height="200" fill="url(#mg)"/>
       <path d="M10 150 C 60 140, 70 60, 130 70 S 200 160, 250 110 S 300 40, 312 30" fill="none" stroke="rgba(255,255,255,.18)" stroke-width="10" stroke-linecap="round"/>
       <path d="M10 150 C 60 140, 70 60, 130 70 S 200 160, 250 110" fill="none" stroke="#ff2a5c" stroke-width="5" stroke-linecap="round" stroke-dasharray="1 0"/>
