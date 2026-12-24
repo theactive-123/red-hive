@@ -31,6 +31,7 @@ body{font-family:General,sans-serif;-webkit-font-smoothing:antialiased;color:var
 .copy{position:absolute;z-index:3}
 .brand{display:flex;align-items:center;gap:.6em;font:600 var(--fs-brand)/1 General;letter-spacing:.02em;color:var(--fg)}
 .brand img{height:1.7em;width:auto}
+.t-red .brand img{filter:brightness(0) invert(1)}
 .brand small{color:var(--mut);font-weight:500}
 .kicker{display:inline-flex;align-items:center;gap:.55em;margin-top:var(--gap1);font:600 var(--fs-kick)/1 General;letter-spacing:.16em;text-transform:uppercase;color:var(--fg);
   padding:.75em 1.1em;border:1px solid var(--gline);border-radius:99px;background:var(--glass);backdrop-filter:blur(10px)}
