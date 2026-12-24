@@ -780,9 +780,9 @@ export const blogBatch1: Post[] = [
       },
       {
         type: "p",
-        text: "Common mistakes we see when reviewing health apps include PHI in URLs and log files, analytics scripts loaded on patient-facing pages, shared admin accounts, and file uploads stored in publicly readable buckets. Each is easy to avoid when it is planned for and painful to clean up afterwards.",
+        text: "Common mistakes in health apps include PHI in URLs and log files, analytics scripts loaded on patient-facing pages, shared admin accounts, and file uploads stored in publicly readable buckets. Each is easy to avoid when it is planned for and painful to clean up afterwards.",
       },
-      { type: "h2", text: "Process, documentation and cost" },
+      { type: "h2", text: "HIPAA-compliant app development: process, documentation and cost" },
       {
         type: "p",
         text: "The Security Rule expects a documented risk analysis, written policies, workforce training, an incident response plan and a list of vendors with signed BAAs. Engineering contributes architecture diagrams, data flow maps, access reviews and evidence of testing. Behavioral health providers should also check whether 42 CFR Part 2 applies, since it adds rules for substance use disorder treatment records.",

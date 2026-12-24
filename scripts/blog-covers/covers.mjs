@@ -96,7 +96,7 @@ export const covers = {
   },
 
   "hipaa-compliant-app-development": {
-    theme: "dark",
+    theme: "red",
     kicker: "Industries · Healthcare",
     hook: "<em>HIPAA-ready</em> by design",
     sub: "A plain-English guide to compliant apps.",
