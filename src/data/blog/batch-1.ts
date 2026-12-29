@@ -839,13 +839,13 @@ export const blogBatch1: Post[] = [
     body: [
       {
         type: "p",
-        text: "Offshore software development usually costs $25 to $60 an hour, nearshore teams in Latin America $50 to $90, and US onshore teams $120 to $200. Those gaps are real and they matter. What they leave out is the cost of everything around the code: writing specs, managing across time zones, fixing misunderstandings and replacing people who leave.",
+        text: "At typical market rates, offshore software development usually costs $25 to $60 an hour, nearshore teams in Latin America $50 to $90, and US onshore teams $120 to $200. Those gaps are real and they matter. What they leave out is the cost of everything around the code: writing specs, managing across time zones, fixing misunderstandings and replacing people who leave.",
       },
       {
         type: "p",
         text: "Plenty of good software is built offshore, and plenty of expensive onshore projects go badly. This comparison is about matching the model to the project, and about what to check whichever way you go.",
       },
-      { type: "h2", text: "Rates and working hours compared" },
+      { type: "h2", text: "Offshore software development vs onshore: rates and working hours" },
       {
         type: "table",
         head: ["Model", "Typical hourly rate", "Overlap with US hours", "Usually works well for"],
@@ -900,7 +900,7 @@ export const blogBatch1: Post[] = [
       },
       {
         type: "p",
-        text: "Our [Project Management Tool](/work/project-management-tool) case study shows the kind of product where this matters. The platform combines workspaces, tasks, time tracking, employee analytics, Stripe subscriptions, an apps center and white-label branding. Every one of those features has business rules that are easy to misread from a ticket, so the build relies on frequent demos and quick answers.",
+        text: "Our [Project Management Tool](/work/project-management-tool) case study shows the kind of product where this matters. The platform combines workspaces, tasks, time tracking, employee analytics, Stripe subscriptions, an apps center and white-label branding. Every one of those features has business rules that are easy to misread from a ticket, so a build like this depends on frequent demos and quick answers.",
       },
       { type: "h3", text: "Habits that make distributed teams work" },
       {
