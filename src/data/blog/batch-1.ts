@@ -996,13 +996,13 @@ export const blogBatch1: Post[] = [
     body: [
       {
         type: "p",
-        text: "Choose Django if your team writes Python, you want a working admin panel on day one, or the product leans on data processing and machine learning. Choose Node.js with TypeScript if you want one language across the front end and back end, expect a lot of real-time features, or already build your web app in React or Next.js. Both handle the scale most SaaS products ever reach.",
+        text: "Django vs Node for a SaaS backend usually comes down to your team and your product. Choose Django if your team writes Python, you want a working admin panel on day one, or the product leans on data processing and machine learning. Choose Node.js with TypeScript if you want one language across the front end and back end, expect a lot of real-time features, or already build your web app in React or Next.js. Both handle the scale most SaaS products ever reach.",
       },
       {
         type: "p",
         text: "The framework matters less than the database design, the tenancy model and the people maintaining it. Still, the two make different trade-offs, and those trade-offs show up in how fast you ship the first version and how easy it is to hire later.",
       },
-      { type: "h2", text: "Quick comparison" },
+      { type: "h2", text: "Django vs Node: a quick comparison" },
       {
         type: "table",
         head: ["", "Django", "Node.js"],

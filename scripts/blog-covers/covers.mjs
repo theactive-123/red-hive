@@ -128,7 +128,7 @@ export const covers = {
   },
 
   "django-vs-nodejs-saas-backend": {
-    theme: "dark",
+    theme: "light",
     kicker: "Tech stack",
     hook: "Django <em>vs</em> Node.js",
     sub: "Which backend fits your SaaS.",
@@ -152,11 +152,11 @@ export const covers = {
           [["", "  "], ["k", "return "], ["", "db.invoice."], ["f", "findMany"], ["", "()"]],
           [["", "})"]],
         ],
-        style: at(430, 360, 560, 160),
+        style: at(400, 380, 560, 160),
       }),
-      vsMid(at(440, 210, 110, 240)),
+      vsMid(at(570, 225, 110, 240)),
       w.chip("Python", at(40, 340, 0, 120)),
-      w.chip("TypeScript", at(820, 300, 0, 220), true),
+      w.chip("TypeScript", at(730, 300, 0, 220), true),
     ],
   },
 
